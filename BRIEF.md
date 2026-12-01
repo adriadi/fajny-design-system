@@ -56,7 +56,7 @@ Append these two lines to the existing `## Parking lot` list, matching its exact
 
 ## What's deliberately NOT in this brief
 
-B-052's `REPORT.md` (question 6) flagged that `contact.php` had an uncommitted change in the working tree it was building in, that it didn't make and didn't commit. That working tree isn't the one either of us has access to now, and the change never reached any branch or remote - there's nothing in this repo or the portfolio repo to pick up. If the owner still has that edit somewhere (her own machine, another session), it needs to come from her directly; nobody should try to reconstruct it from memory.
+B-052's `REPORT.md` (question 6) flagged that `contact.php` had an uncommitted change in the working tree it was building in. That edit was the owner's own (a security/deliverability hardening pass: origin-restricted CORS instead of `*`, a honeypot field, control-character stripping instead of HTML-escaping, input-length caps, a dedicated `From`/envelope-sender address). It's already committed and pushed directly to `portfolio/fajny-ds-case-study` (commit `245480f`) - not part of this brief, nothing left to do here.
 
 ## Report back
 
