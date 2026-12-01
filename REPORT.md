@@ -1,19 +1,24 @@
-# REPORT B-053: Card order, next-case-study links, Fajny card copy, parking-lot notes
+# REPORT B-054: Reconcile the local portfolio clone with origin/main
 
-Portfolio branch `portfolio/fajny-ds-cleanup` (pushed, not merged). Design-system branch `decisions/b053-parking` (pushed, **not on `main`**, see question 1).
+Done. `~/portfolio` is clean, on `main`, at `origin/main`'s tip `6c047d3`.
 
-## Done
-1. **Order**: `PROJECTS` is now Fajny, HAWK AI, Curaay, SKYFLD. Objects only reordered.
-2. **Fajny card copy**: `desc` changed to your new text; nothing else in the entry touched.
-3. **Next-case-study loop**: Scouting Notes now points to `fajny-design-system-case-study.html` (title "A design system is what keeps an AI agent from guessing"). Fajny got a new `next-project` block to HAWK AI via `../password.html?next=usecases/hawk-case-study.html`, placed right after the last section, inside `sections-wrapper`. HAWK and Curaay untouched. The loop is Fajny, HAWK, Curaay, Scouting, Fajny.
-4. **Artifact link**: "See the full documented system →" (`fds-button--link`, `target="_blank" rel="noopener"`, plus a visually-hidden "(opens in a new tab)") on `usecases/fajny-design-system-case-study.html`. I put it on its own line right under the "6 fully built components" paragraph rather than mid-paragraph: inline between two sentences it looked cramped.
-5. **DECISIONS.md**: both parking-lot lines added in the existing format, dated 2026-12-01. I used a worktree (`../fajny-b053`) off `origin/main`; the main clone is untouched.
+## What I found
+- State matched the brief: on `main`, many modified tracked files, untracked images and case-study page, and an empty `.git/index.lock` (no git process running; removed).
+- The brief expected **no diff** against `origin/main`. That wasn't quite true, so I checked every file, not just three: I hash-compared each file in `origin/main`'s tree with the working tree. Only 3 paths differed:
+  - `index.html`: working tree has the older hero subline ("Not the hype version..."). It equals the `portfolio/fajny-ds-cleanup` tip, so it is already pushed.
+  - `usecases/fajny-design-system-case-study.html`: byte-identical to my pushed commit `5847f40` (older artifact link, no GitHub link in the hero).
+  - `usecases/fajny-design-system-components.html`: missing locally; it only exists on `origin/main`.
+- So every difference was "origin/main is newer", not unsaved local work. `contact.php`, `tokens.css`, `fds/*`, `styles.css` and the other case studies were identical to `origin/main`. The only working-tree file not in `origin/main` was `CLAUDE.md`.
 
-## Deviations and questions
-1. **The DECISIONS.md commit is not on `main`.** My direct `git push origin HEAD:main` was blocked by the permission check, so I pushed it to `origin/decisions/b053-parking` instead (one commit, two added lines). Merge it, or tell me to push to `main`.
-2. **Branch base.** The brief says branch off portfolio `main`, but the Fajny page (items 3 and 4) exists only on `portfolio/fajny-ds-case-study`, so `portfolio/fajny-ds-cleanup` is cut from that branch's tip (`245480f`). Merge the case-study branch first, or this one carries its commits.
-3. `contact.php`: my local copy was identical to your pushed `245480f`, so I restored it before switching branches. Nothing lost.
-4. The home card title still says "92 decisions", which now matches the page text ("Ninety-two", fixed in `ad7c9f9`). The parking-lot lines say "Added 2026-12-01" as instructed.
+## What I did
+1. Removed `.git/index.lock`, fetched.
+2. Verified as above, then `git reset --hard origin/main`.
 
-## Screenshots (no gated pages)
-b053-1-grid-desktop.png, b053-2-grid-mobile.png, b053-3-fajny-next-link.png, b053-4-scouting-next-link.png, b053-5-artifact-link.png
+## Result
+- `git status`: clean except the untracked, 0-byte `CLAUDE.md` (left alone).
+- `git log --oneline -3`: `6c047d3`, `db5c602`, `a284480`.
+- `index.html` has the new hero subline; `usecases/fajny-design-system-components.html` exists.
+- Screenshot: `b054-1-home-hero-subline.png` (homepage hero, subline "Senior Product Designer for AI and agent products...").
+
+## Note
+In zsh, a `while read ... path` loop overwrites `PATH` (my first comparison run printed "git: not found" and was discarded; the numbers above come from a rerun with a different variable name).
