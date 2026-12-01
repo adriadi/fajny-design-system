@@ -115,6 +115,8 @@ Every decision I made while building this system: what I chose, why, and what I 
 - **Apply the motion rules to the portfolio**: end the hero loops before 5 seconds (WCAG 2.2.2) and add reduced motion everywhere. Added 2026-10-21.
 - **The design system page's generated token card** (`api/tokens.md`, `tokens.css` on the page) shows values from before the colour stage. Publishing data files doesn't regenerate it, and the page can't be saved by hand. Agents should read the repo. Added 2026-11-02.
 - **Replace the design system page** with a read-only documentation page of our own, generated from the repo, instead of the editable "Design System" template (editing off leaves only Overview working). Added 2026-11-03.
+- **A warning/amber status-colour token**: Tag's status dot only has real tokens for success (green) and error (red); "needs watching"-type amber/warning states (used ad hoc in the Fajny case-study results grid) have no token yet and shouldn't get one invented on the fly. Added 2026-12-01.
+- **A Skill for design-system builds**: this project's "Fajny design system" components artifact fell out of sync with the actual build (it documented 1 of 6 components for weeks after all 6 were built) because keeping it current was manual and easy to forget. Worth a Skill that all future design-system work follows, so the components artifact, `DECISIONS.md` and the live components stay in lockstep by default instead of needing a manual catch-up pass like this one. Added 2026-12-01.
 
 ## Graveyard
 
