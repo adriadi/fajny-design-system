@@ -72,7 +72,7 @@ A component may hold a literal value only for see-through decoration that never 
 
 | Where | Literal | What it is |
 | --- | --- | --- |
-| `components/navigation.css`, `.fds-nav--scrolled` | `background-color: oklch(96% 0.012 75 / 0.92)` | The bar's see-through fill once the page has scrolled, on a light surface |
+| `components/navigation.css`, `.fds-nav--scrolled` | `background-color: oklch(100% 0 0 / 0.92)` | The bar's see-through fill once the page has scrolled, on a light surface: white, like the page |
 | `components/navigation.css`, `.fds-nav--scrolled` | `backdrop-filter: blur(12px)` | The blur behind that bar |
 | `components/navigation.css`, `.fds-nav__backdrop` | `background-color: oklch(0% 0 0 / 0.18)` | The scrim over the page while the drawer is open |
 

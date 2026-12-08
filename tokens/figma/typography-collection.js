@@ -28,8 +28,8 @@ const PLAN = {
     {
       "role": "title",
       "variable": "font/size/title",
-      "mobile": 36,
-      "desktop": 72,
+      "mobile": 34,
+      "desktop": 56,
       "family": "Syne",
       "style": "Medium",
       "lineHeight": 110,
@@ -38,14 +38,14 @@ const PLAN = {
       "tracking": "-0.025em",
       "letterSpacing": -2.5,
       "textCase": "ORIGINAL",
-      "description": "36px to 72px. The page title of an article or detail page: the page’s single h1. Gold italic allowed (decision 28).",
+      "description": "34px to 56px. The page title of an article or detail page: the page’s single h1. Never larger than display.",
       "sample": "Settings, but make them friendly"
     },
     {
       "role": "heading",
       "variable": "font/size/heading",
-      "mobile": 32,
-      "desktop": 52,
+      "mobile": 30,
+      "desktop": 40,
       "family": "Syne",
       "style": "Medium",
       "lineHeight": 110,
@@ -54,7 +54,7 @@ const PLAN = {
       "tracking": "-0.025em",
       "letterSpacing": -2.5,
       "textCase": "ORIGINAL",
-      "description": "32px to 52px. Section titles (h2). Gold italic allowed (decision 28).",
+      "description": "30px to 40px. Section titles (h2).",
       "sample": "What your team did while you were at lunch"
     },
     {

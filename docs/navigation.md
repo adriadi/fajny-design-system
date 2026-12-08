@@ -45,7 +45,7 @@ The links collapse into the drawer when they don't fit in the bar: the script me
 
 ## Scrolled
 
-After 40px of scroll the script adds `fds-nav--scrolled`: on a light surface the bar turns see-through (a 92% light fill) and blurred, so the page shows faintly behind it. On a dark surface the bar stays solid. The see-through fill, the blur and the scrim are decoration with no token (decision 54): they're the only literals in `navigation.css`, each on a line marked "Decoration, not a token", and they're listed under "Allowed decoration" in the README.
+After 40px of scroll the script adds `fds-nav--scrolled`: on a light surface the bar turns see-through (a 92% white fill, the colour of the page) and blurred, so the page shows faintly behind it. On a dark surface the bar stays solid. The see-through fill, the blur and the scrim are decoration with no token (decision 54): they're the only literals in `navigation.css`, each on a line marked "Decoration, not a token", and they're listed under "Allowed decoration" in the README.
 
 ## Keyboard and screen readers
 
