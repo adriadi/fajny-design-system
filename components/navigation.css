@@ -57,7 +57,7 @@
 
 /* Scrolled, on a light surface: the bar is see-through and blurred, so the page shows faintly behind it. */
 .fds-nav--scrolled:not(.fds-surface-dark) {
-  background-color: oklch(96% 0.012 75 / 0.92); /* Decoration, not a token: a see-through fill. */
+  background-color: oklch(100% 0 0 / 0.92); /* Decoration, not a token: a see-through fill. */
   backdrop-filter: blur(12px); /* Decoration, not a token: a blur. */
 }
 

@@ -39,7 +39,7 @@ Every variant in every state, on a light and a dark surface.
 | --- | --- | --- |
 | Primary | navy, cream label (10.01:1); hover lighter navy (7.36:1) | gold, navy label (6.11:1); hover cream (10.01:1) |
 | Secondary | light blue, navy label (9.32:1); hover blue (6.61:1) | the same as on light |
-| Link | muted (5.25:1 on the page background); hover navy | light muted (6.25:1); hover cream |
+| Link | muted (5.91:1 on the page background); hover navy | light muted (6.25:1); hover cream |
 
 Colour changes take `duration-fast` with `easing-standard`. Nothing moves, so reduced motion needs no change.
 
@@ -49,7 +49,7 @@ Colour changes take `duration-fast` with `easing-standard`. Nothing moves, so re
 - **Size:** main buttons are 48px high. The navigation button is 32px high and its clickable area is extended to 48px by a transparent `::after` (WCAG 2.5.5). Links are at least 24px high (WCAG 2.5.8).
 - **Disabled:** use `aria-disabled="true"`, not the `disabled` attribute. The button stays focusable, so a screen reader can reach it, and the reason next to it can be read. Your script must ignore activation while it's set. Don't disable links: remove them or explain why the destination isn't available.
 - **Loading:** replace the label with a progress text, set `aria-disabled="true"` and `data-loading`, and put the same text in a `role="status"` region next to the button, so it's announced. No spinner: it would be a looping animation (decision 42). When it's done, restore the label, remove both attributes, and announce the result in the same region.
-- **Label:** write it in sentence case. The `label` role makes it uppercase, and screen readers read the sentence-case text. An icon inside a button is decoration (`aria-hidden="true"`); a button with only an icon needs an `aria-label`.
+- **Label:** write it in sentence case. The `label` role leaves the case as written. An icon inside a button is decoration (`aria-hidden="true"`); a button with only an icon needs an `aria-label`.
 
 ## Do and don't
 

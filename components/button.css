@@ -7,7 +7,7 @@
  * Variants: --primary, --secondary, --link. Size: --nav, the small navigation button.
  * States come from the element, not from classes: :hover, :active, :focus-visible,
  * aria-disabled="true" (or :disabled) and data-loading (loading also sets aria-disabled="true").
- * Write the label in sentence case: the label role makes it uppercase.
+ * Write the label in sentence case: the label role leaves it as written.
  * Inside .fds-surface-dark the primary button turns gold and the link light by themselves;
  * the secondary button looks the same on every surface.
  */

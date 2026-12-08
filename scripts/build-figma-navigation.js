@@ -271,7 +271,7 @@ const note = (frame, chars) => docText(chars, 'small', 'color/text-muted').then(
 const light = docFrame('Page background', 'VERTICAL', { itemSpacing: 24, paddingTop: 40, paddingBottom: 40, paddingLeft: 40, paddingRight: 40 });
 variantsSection.appendChild(light);
 docSurface(light, 'Light surface');
-light.appendChild(await docText('Page background', 'overline', 'color/text-muted'));
+light.appendChild(await docText('Page background', 'small', 'color/text-muted'));
 await note(light, 'Full: the current page has the underline; the call to action is a Button');
 light.appendChild(instance(PLAN.variants[0]));
 await note(light, 'Collapsed, closed and open: the links sit in a drawer behind the menu button');
@@ -286,7 +286,7 @@ light.appendChild(instance(PLAN.variants[3]));
 const dark = docFrame('Dark surface', 'VERTICAL', { itemSpacing: 24, paddingTop: 40, paddingBottom: 40, paddingLeft: 40, paddingRight: 40 });
 variantsSection.appendChild(dark);
 docSurface(dark, 'Dark surface');
-dark.appendChild(await docText('Dark surface', 'overline', 'color/text-muted'));
+dark.appendChild(await docText('Dark surface', 'small', 'color/text-muted'));
 await note(dark, 'Full and minimal on a dark surface: the roles switch, the call to action turns gold, the current link and its underline turn gold');
 const [cc, cid] = docModeOf('color', S.darkMode);
 for (const v of [PLAN.variants[0], PLAN.variants[3]]) {

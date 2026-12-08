@@ -187,7 +187,7 @@ ${DOC_RUNTIME}
       docSurface(surface, mode);
       surface.counterAxisSizingMode = 'FIXED';
       surface.resize(624, surface.height);
-      surface.appendChild(await docText(mode, 'overline', 'color/text-muted'));
+      surface.appendChild(await docText(mode, 'small', 'color/text-muted'));
       for (const name of group.roles) {
         const r = roleBy[name];
         const line = docFrame(name, 'HORIZONTAL', { itemSpacing: 20 });

@@ -23,12 +23,11 @@
   border: var(--fds-border-width-default) solid var(--fds-color-border);
   border-radius: var(--fds-radius-pill);
   color: var(--fds-color-text);
-  font-family: var(--fds-font-family-overline);
-  font-size: var(--fds-font-size-overline);
-  line-height: var(--fds-font-line-height-overline);
-  font-weight: var(--fds-font-weight-overline);
-  letter-spacing: var(--fds-font-letter-spacing-overline);
-  text-transform: var(--fds-font-text-transform-overline);
+  font-family: var(--fds-font-family-small);
+  font-size: var(--fds-font-size-small);
+  line-height: var(--fds-font-line-height-small);
+  font-weight: var(--fds-font-weight-small);
+  letter-spacing: var(--fds-font-letter-spacing-small);
   white-space: nowrap;
 }
 

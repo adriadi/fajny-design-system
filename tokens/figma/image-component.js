@@ -276,7 +276,7 @@ const row = async (cells, header) => {
   const line = docFrame(cells[0] + ' ' + cells[1], 'HORIZONTAL', { itemSpacing: 24 });
   table.appendChild(line);
   for (let i = 0; i < cells.length; i++) {
-    line.appendChild(await docText(cells[i], header ? 'overline' : i === 0 ? 'body' : 'small', header || i > 0 ? 'color/text-muted' : 'color/text', COLUMNS[i]));
+    line.appendChild(await docText(cells[i], header ? 'small' : i === 0 ? 'body' : 'small', header || i > 0 ? 'color/text-muted' : 'color/text', COLUMNS[i]));
   }
 };
 await row(PLAN.exportHeader, true);

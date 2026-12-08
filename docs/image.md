@@ -6,7 +6,7 @@ A picture inside a component, always at one ratio, 16:10. It's nested in the Car
 
 Every image in a component is 16:10, the shape of a laptop screen, so product screenshots fit without much cropping. The class sets it with `aspect-ratio`; the picture fills the frame with `object-fit: cover` and is centred, so the edges are cropped, never stretched or letterboxed. Keep what matters in the middle of the picture.
 
-The image has no radius of its own. The component it sits in rounds it: the Card rounds the image's top corners with its own `radius-lg`.
+The image has no radius of its own, and images have square corners (decision 99): an image that stands on its own, on a page or in running text, is never rounded. Inside a component, the component's own corners clip it: the Card's `radius-lg` shapes the outer top corners of the image in a card.
 
 ## Export sizes
 

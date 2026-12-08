@@ -169,7 +169,7 @@ const PLAN = {
       "Yes": "shadow/lg"
     },
     "styles": {
-      "overline": "overline",
+      "overline": "small",
       "title": "card-title",
       "text": "small",
       "meta": "small",
@@ -635,7 +635,7 @@ for (const [name, mode, fillRole] of PLAN.surfaces) {
   variantsSection.appendChild(frame);
   docSurface(frame, mode);
   if (fillRole) frame.fills = [docPaint(fillRole)];
-  frame.appendChild(await docText(name, 'overline', 'color/text-muted'));
+  frame.appendChild(await docText(name, 'small', 'color/text-muted'));
   const rows = [
     ['Default card: linked, linked with an image, not linked, not linked with an image', 'Default', null, shown.map(([i, l]) => [i, l, 'Default'])],
     ['Linked card, hovered and focused (the gold badge shows on an image card)', 'Default', null, linkedStates.map(([i, st]) => [i, 'Yes', st])],

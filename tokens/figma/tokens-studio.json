@@ -96,7 +96,7 @@
       "50": {
         "$value": "#F5F1EB",
         "$type": "color",
-        "$description": "Page background.",
+        "$description": "Text on dark surfaces and on the navy action fill.",
         "$extensions": {
           "com.figma.scopes": [
             "NONE"
@@ -356,7 +356,7 @@
       "lg": {
         "$value": "16px",
         "$type": "dimension",
-        "$description": "Every card (text and image), images, banners and modals.",
+        "$description": "Every card (text and image), banners and modals. Not images: they have square corners (decision 99).",
         "$extensions": {
           "com.figma.scopes": [
             "CORNER_RADIUS"

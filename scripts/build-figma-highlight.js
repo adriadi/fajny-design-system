@@ -5,7 +5,7 @@
 // Variant (Light, Dark): two variants. Light: a color/surface-highlight fill, a rule on the left only in
 // color/border-highlight at border-width/default, square corners (decision 75), an optional icon, the quote in
 // the quote text style (upright in Figma: Syne has no italic here) and the source in small, muted. Dark: a
-// color/surface-dark fill, radius/sm, a label (overline), a heading (subheading) and two paragraphs (body,
+// color/surface-dark fill, radius/sm, a label (small), a heading (subheading) and two paragraphs (body,
 // muted). Each variant carries its own colour mode (Light surface, Dark surface), so it looks the same wherever
 // it is placed, as in code. Show icon and Show source are switches; the texts are properties.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -20,7 +20,7 @@ const SHARED = {
   radius: 'radius/sm',
   fill: 'color/surface-highlight', rule: 'color/border-highlight', dark: 'color/surface-dark',
   text: 'color/text', muted: 'color/text-muted', modes: { Light: 'Light surface', Dark: 'Dark surface' },
-  styles: { quote: 'quote', cite: 'small', label: 'overline', title: 'subheading', text: 'body' },
+  styles: { quote: 'quote', cite: 'small', label: 'small', title: 'subheading', text: 'body' },
   iconPath: 'M21 12a9 9 0 1 1-3-6.7M21 4v5h-5',
   props: { quote: 'Quote', cite: 'Source', showIcon: 'Show icon', showCite: 'Show source', label: 'Label', title: 'Title', text1: 'Paragraph 1', text2: 'Paragraph 2' },
   defaults: {
@@ -254,7 +254,7 @@ for (const [name, mode, fillRole] of [['Page background', 'Light surface', null]
   variantsSection.appendChild(frame);
   docSurface(frame, mode);
   if (fillRole) frame.fills = [docPaint(fillRole)];
-  frame.appendChild(await docText(name, 'overline', 'color/text-muted'));
+  frame.appendChild(await docText(name, 'small', 'color/text-muted'));
   await note(frame, 'Light: a quote with its source, no icon');
   frame.appendChild(instance('Light'));
   await note(frame, 'Light: a cited statistic');
