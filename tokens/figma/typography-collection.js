@@ -92,7 +92,7 @@ const PLAN = {
     {
       "role": "lead",
       "variable": "font/size/lead",
-      "mobile": 15,
+      "mobile": 17,
       "desktop": 18,
       "family": "Inter",
       "style": "Regular",
@@ -102,7 +102,7 @@ const PLAN = {
       "tracking": "0",
       "letterSpacing": 0,
       "textCase": "ORIGINAL",
-      "description": "15px to 18px. The intro paragraph under a page or section title.",
+      "description": "17px to 18px. The intro paragraph under a page or section title.",
       "sample": "Plan your projects, invite your team and keep every decision where you can find it again. Changes save themselves, so you don't have to."
     },
     {

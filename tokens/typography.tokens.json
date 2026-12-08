@@ -28,7 +28,7 @@
       "heading":    { "$value": "clamp(1.875rem, 1.6011rem + 1.124vw, 2.5rem)",       "$description": "30px to 40px. Section titles (h2)." },
       "subheading": { "$value": "clamp(1.375rem, 1.1559rem + 0.899vw, 1.875rem)",    "$description": "22px to 30px. Subsection titles (h3), e.g. form headings. Never gold: it can be smaller than 24px (decision 28)." },
       "card-title": { "$value": "clamp(1.125rem, 1.0154rem + 0.449vw, 1.375rem)",    "$description": "18px to 22px. Titles inside cards. Never gold (decision 28)." },
-      "lead":       { "$value": "clamp(0.9375rem, 0.8553rem + 0.337vw, 1.125rem)",   "$description": "15px to 18px. The intro paragraph under a page or section title." },
+      "lead":       { "$value": "clamp(1.0625rem, 1.0351rem + 0.112vw, 1.125rem)",   "$description": "17px to 18px. The intro paragraph under a page or section title." },
       "body":       { "$value": "clamp(0.9375rem, 0.9101rem + 0.112vw, 1rem)",       "$description": "15px to 16px. Body text." },
       "small":      { "$value": "clamp(0.8125rem, 0.7851rem + 0.112vw, 0.875rem)",   "$description": "13px to 14px. Secondary text: captions, meta, card descriptions." },
       "overline":   { "$value": "clamp(0.6875rem, 0.6601rem + 0.112vw, 0.75rem)",   "$description": "11px to 12px. Deprecated in v2, removed when no page uses it. Uppercase labels above a title (eyebrows). Uppercase through font.text-transform.overline." },
