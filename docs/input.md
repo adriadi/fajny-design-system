@@ -44,10 +44,10 @@ Nothing animates, so reduced motion needs no change.
 
 | Pair | On `color-background` | On `color-surface` (the field) | On `color-surface-subtle` |
 | --- | --- | --- | --- |
-| Value and label, `color-text` | 10.01:1 | 11.27:1 | 9.24:1 |
-| Placeholder and help, `color-text-placeholder`, `color-text-muted` | 5.25:1 | 5.91:1 | 4.85:1 |
-| Error text and border, `color-error` | 5.88:1 | 6.61:1 | 5.42:1 |
-| Border, `color-border-input` | 3.36:1 | 3.78:1 | 3.10:1 |
+| Value and label, `color-text` | 11.27:1 | 11.27:1 | 9.24:1 |
+| Placeholder and help, `color-text-placeholder`, `color-text-muted` | 5.91:1 | 5.91:1 | 4.85:1 |
+| Error text and border, `color-error` | 6.61:1 | 6.61:1 | 5.42:1 |
+| Border, `color-border-input` | 3.78:1 | 3.78:1 | 3.10:1 |
 
 ## Light surfaces only
 

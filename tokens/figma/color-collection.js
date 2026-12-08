@@ -41,7 +41,7 @@ const PLAN = {
       "scopes": [
         "TEXT_FILL"
       ],
-      "description": "Gold italic words in headings (decision 18). Allowed only in display, title and heading, the roles that never go below 24px (decision 28). Never in subheading, card-title or text roles: at 3.5–3.8:1 on the beige backgrounds (4.3:1 on white) it passes AA only as large text. On a dark surface it becomes color-text-emphasis-on-dark."
+      "description": "Deprecated in v2, removed when no page uses it. Gold italic words in headings (decisions 18 and 28). It passes AA only as large text (4.3:1 on white), so it was allowed only in display, title and heading. On a dark surface it becomes color-text-emphasis-on-dark."
     },
     {
       "name": "color/text-on-action",
@@ -63,13 +63,13 @@ const PLAN = {
     },
     {
       "name": "color/background",
-      "light": "sand/50",
-      "dark": "sand/50",
+      "light": "white",
+      "dark": "white",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Page background."
+      "description": "Page background: white, like the product screenshots."
     },
     {
       "name": "color/surface",
@@ -127,7 +127,7 @@ const PLAN = {
       "scopes": [
         "STROKE_COLOR"
       ],
-      "description": "Resting input underlines. 3.36:1 on background, 3.78 on surface, 3.10 on surface-subtle (WCAG 1.4.11 needs 3:1). Inputs appear only on light surfaces. Light surfaces only."
+      "description": "Resting input underlines. 3.78:1 on background and surface, 3.10 on surface-subtle (WCAG 1.4.11 needs 3:1). Inputs appear only on light surfaces. Light surfaces only."
     },
     {
       "name": "color/border-strong",
@@ -232,7 +232,7 @@ const PLAN = {
         "TEXT_FILL",
         "STROKE_COLOR"
       ],
-      "description": "The only error colour: field errors, invalid underlines, error messages. 5.88:1 on background, 6.61 on surface, 5.42 on surface-subtle. Light surfaces only: 1.70:1 on color-surface-dark."
+      "description": "The only error colour: field errors, invalid underlines, error messages. 6.61:1 on background and surface, 5.42 on surface-subtle. Light surfaces only: 1.70:1 on color-surface-dark."
     },
     {
       "name": "color/success",
@@ -242,13 +242,13 @@ const PLAN = {
         "TEXT_FILL",
         "STROKE_COLOR"
       ],
-      "description": "The only success colour. 6.27:1 on background, 7.06 on surface, 5.79 on surface-subtle. Light surfaces only: 1.60:1 on color-surface-dark."
+      "description": "The only success colour. 7.06:1 on background and surface, 5.79 on surface-subtle. Light surfaces only: 1.60:1 on color-surface-dark."
     }
   ],
   "page": {
     "subtitle": "Named by role, not by hue.",
     "surfaceSubtitle": "Surfaces switch the text roles automatically, as in Material 3.",
-    "surfaceText": "Put dark content inside .fds-surface-dark and every base role inside it (--fds-color-text, -text-muted, -text-emphasis, -border, -border-rule, -focus, -action) takes its dark-surface value. Components only ever use the base roles; the -on-dark tokens are values, never referenced directly.",
+    "surfaceText": "Put dark content inside .fds-surface-dark and every base role inside it (--fds-color-text, -text-muted, -border, -border-rule, -focus, -action) takes its dark-surface value. Components only ever use the base roles; the -on-dark tokens are values, never referenced directly.",
     "groups": [
       {
         "name": "Text",
@@ -351,7 +351,7 @@ const PLAN = {
       {
         "name": "sand/50",
         "hex": "#F5F1EB",
-        "description": "Page background."
+        "description": "Text on dark surfaces and on the navy action fill."
       },
       {
         "name": "sand/100",

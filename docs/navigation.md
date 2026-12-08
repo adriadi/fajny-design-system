@@ -25,13 +25,13 @@ On a dark surface, add `fds-surface-dark` to the navigation: the roles switch by
 | Call to action | `<a class="fds-button fds-button--primary fds-button--nav" href="…">` | The last item of the list. One per navigation. |
 | Back link (minimal) | `<a class="fds-button fds-button--link fds-nav__link fds-nav__back" href="…"><span aria-hidden="true">←</span> All work</a>` | The arrow is a decorative `<span>`, not CSS content, so screen readers don't read it out. |
 
-Write labels in sentence case: the label text role makes them uppercase.
+Write labels in sentence case: the label text role leaves them as written.
 
 ## The current page
 
 The link to the page you're on has `aria-current="page"` and a `border-bottom` of 1.5px in `color-border-rule` under it, and its text takes the same role: navy on a light surface, gold inside a dark surface, where the role switches by itself (decisions 72 and 73). Set `aria-current="page"` in the page's own markup, on every page that has a link to itself. A link to a section of the page (`href="#id"`) is never "current": the underline marks the page, not the scroll position, so the navigation doesn't announce changes while you read.
 
-The marker passes on every surface: navy on a light surface is 10.01:1 against `color-background`, 11.27:1 against `color-surface`, 9.24:1 against `color-surface-subtle`; gold on a dark surface is 6.11:1 against `color-surface-dark`. Gold on a light surface (the first idea in decision 72) was 1.64:1, under the 3:1 that WCAG 1.4.11 asks of a graphic that shows a state, which is why the role is `color-border-rule`. The underline is the cue that doesn't depend on colour; `aria-current` is for screen readers.
+The marker passes on every surface: navy on a light surface is 11.27:1 against `color-background` and `color-surface`, 9.24:1 against `color-surface-subtle`; gold on a dark surface is 6.11:1 against `color-surface-dark`. Gold on a light surface (the first idea in decision 72) was 1.64:1, under the 3:1 that WCAG 1.4.11 asks of a graphic that shows a state, which is why the role is `color-border-rule`. The underline is the cue that doesn't depend on colour; `aria-current` is for screen readers.
 
 ## Collapsing
 
@@ -57,7 +57,7 @@ After 40px of scroll the script adds `fds-nav--scrolled`: on a light surface the
 
 ## Type and size
 
-Brand and links use the `label` text role (13px at 390px, growing to 14px at 1280px; Inter 500; uppercase; 0.06em). The bar is at least `space-16` (64px) high, with the page's `space-gutter` at the sides, a `border-width.default` line under it in `color-border` and a solid fill: `color-background`, or `color-surface-dark` on a dark surface. The links are `space-10` apart; the underline sits `space-1` below the text. The menu button is `space-10` (40px) square, with three `space-6`-wide lines; the links in the drawer have a 48px hit area. Contrast: links `color-text-muted` on `color-background` 5.25:1 (`color-text` on hover, `color-border-rule` for the current page, both 10.01:1); on a dark surface 6.25:1, 10.01:1 and 6.11:1.
+Brand and links use the `label` text role (15px at 390px, growing to 16px at 1280px; Inter 500; sentence case; no letter spacing). The bar is at least `space-16` (64px) high, with the page's `space-gutter` at the sides, a `border-width.default` line under it in `color-border` and a solid fill: `color-background`, or `color-surface-dark` on a dark surface. The links are `space-10` apart; the underline sits `space-1` below the text. The menu button is `space-10` (40px) square, with three `space-6`-wide lines; the links in the drawer have a 48px hit area. Contrast: links `color-text-muted` on `color-background` 5.25:1 (`color-text` on hover, `color-border-rule` for the current page, both 10.01:1); on a dark surface 6.25:1, 10.01:1 and 6.11:1.
 
 ## Do and don't
 

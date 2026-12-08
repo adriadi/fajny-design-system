@@ -10,7 +10,7 @@ A small design system built so that AI agents (Claude Code and others) can build
 
 Accessibility and WCAG AA compliance come first (decision 33).
 
-- **Surfaces switch the text roles automatically**, as in Material 3. Put dark content inside `.fds-surface-dark` and every base role inside it (`--fds-color-text`, `-text-muted`, `-text-emphasis`, `-border`, `-border-rule`, `-focus`, `-action`) takes its dark-surface value. Components only ever use the base roles; the `-on-dark` tokens are values, never referenced directly.
+- **Surfaces switch the text roles automatically**, as in Material 3. Put dark content inside `.fds-surface-dark` and every base role inside it (`--fds-color-text`, `-text-muted`, `-border`, `-border-rule`, `-focus`, `-action`) takes its dark-surface value. Components only ever use the base roles; the `-on-dark` tokens are values, never referenced directly.
 - **Every allowed pair passes WCAG**: 4.5:1 for text, 3:1 for large text (24px+) and for borders and focus rings. `npm run build` checks every pair and fails if one drops below its minimum.
 - **Text zooms to 200%** (WCAG 1.4.4). Every font size is `clamp()` in rem, from a 390px screen to a 1280px screen, and its max is at most 2.5× its min. `npm run build` fails otherwise.
 - **Forms and status messages appear on light surfaces only.** `--fds-color-error`, `-success`, `-text-placeholder`, `-border-input` and `-border-strong` have no dark-surface value, and the build fails if one is given one.
@@ -37,7 +37,7 @@ Components use the roles, never the palette. The roles fall into five groups:
 
 | Group | Roles | What they're for |
 | --- | --- | --- |
-| Text | `text`, `text-muted`, `text-placeholder`, `text-emphasis`, `text-on-action`, `text-on-accent`, `text-on-secondary` | What text is set in: one main colour, a muted one for secondary text, and the colours for text on fills. |
+| Text | `text`, `text-muted`, `text-placeholder`, `text-emphasis` (deprecated in v2, decision 97), `text-on-action`, `text-on-accent`, `text-on-secondary` | What text is set in: one main colour, a muted one for secondary text, and the colours for text on fills. |
 | Surfaces | `background`, `surface`, `surface-subtle`, `surface-highlight`, `surface-dark` | What content sits on: the page, cards, alternate sections, the light Highlight and every dark area. |
 | Lines and focus | `border`, `border-input`, `border-strong`, `border-rule`, `border-highlight`, `focus` | Dividers, input underlines, decorative rules and the keyboard focus ring. |
 | Actions | `action`, `action-hover`, `secondary`, `secondary-hover`, `accent` | Button fills, their hover, and the gold accent fill. |
@@ -157,7 +157,7 @@ Known limitation: shadow colours are hex values (navy-900 with its opacity), not
 Text styles take their size from the `typography` mode of the frame they sit in: set a frame to `Mobile` or `Desktop`. Line height and letter spacing are percentages on the style (decision 47), so they follow the size in both modes. Known limitations of typography in Figma:
 
 - Sizes exist at 390px and 1280px only; the fluid sizes in between are code only.
-- Gold emphasis is upright: Figma has no Syne italic, and browsers slant Syne themselves.
+- Gold italic emphasis in headings is retired (decision 97): `color-text-emphasis` is deprecated and no page should use it.
 - Font sizes are px at a 16px root; the browser's font size setting and the fallback fonts are code only.
 
 ## License

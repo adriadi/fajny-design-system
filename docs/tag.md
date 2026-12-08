@@ -35,13 +35,13 @@ Every pair passes WCAG AA at the tag's size (11px at 390px, 12px at 1280px, uppe
 
 | Variant, on | Text | Contrast |
 | --- | --- | --- |
-| Default, on `color-background` | `color-text` | 10.01:1 |
+| Default, on `color-background` | `color-text` | 11.27:1 |
 | Default, on `color-surface` | `color-text` | 11.27:1 |
 | Default, on `color-surface-subtle` | `color-text` | 9.24:1 |
 | Default, inside a dark surface | `color-text` (light) | 10.01:1 |
 | Accent, on its own `color-surface-dark` fill | `color-accent` | 6.11:1 |
 | Filled, on `color-accent` | `color-text-on-accent` | 6.11:1 |
-| Muted, on `color-background` | `color-text-muted` | 5.25:1 |
+| Muted, on `color-background` | `color-text-muted` | 5.91:1 |
 | Muted, on `color-surface` | `color-text-muted` | 5.91:1 |
 | Muted, on `color-surface-subtle` | `color-text-muted` | 4.85:1 |
 | Muted, inside a dark surface, and the dimmed Accent | `color-text-muted` (light) | 6.25:1 |
@@ -51,7 +51,7 @@ The border is decorative (a tag is read by its text), so it has no contrast mini
 
 ## Type and size
 
-One size for every tag: the `overline` text role (11px at 390px, growing to 12px at 1280px; Inter 600; uppercase; 0.12em), padding `space-1` above and below and `space-3` at the sides, a `border-width.default` border, `radius-pill`, and `space-2` between the dot and the label. The tag is about 26px tall. Don't set another size, even for a tag over a photo.
+One size for every tag: the `overline` text role (deprecated in v2, decision 98; Tag uses it until the role is removed) (11px at 390px, growing to 12px at 1280px; Inter 600; uppercase; 0.12em), padding `space-1` above and below and `space-3` at the sides, a `border-width.default` border, `radius-pill`, and `space-2` between the dot and the label. The tag is about 26px tall. Don't set another size, even for a tag over a photo.
 
 The tag stays on one line (`white-space: nowrap`): keep labels short, two or three words.
 

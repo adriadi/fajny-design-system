@@ -16,7 +16,7 @@
   },
   "sand": {
     "$type": "color",
-    "50":  { "$value": "#F5F1EB", "$description": "Page background." },
+    "50":  { "$value": "#F5F1EB", "$description": "Text on dark surfaces and on the navy action fill." },
     "100": { "$value": "#EDE8E0" },
     "300": { "$value": "#D9D1C5" },
     "400": { "$value": "#C8C0B4", "$description": "Muted text on dark surfaces." }

@@ -120,7 +120,7 @@ const PLAN = {
         "variable": "radius/lg",
         "wide": false,
         "value": "16px",
-        "description": "Every card (text and image), images, banners and modals."
+        "description": "Every card (text and image), banners and modals. Not images: they have square corners (decision 99)."
       },
       {
         "name": "radius/pill",

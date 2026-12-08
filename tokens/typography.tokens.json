@@ -23,7 +23,7 @@
     },
     "size": {
       "$type": "dimension",
-      "display":    { "$value": "clamp(2.5rem, 0.9663rem + 6.292vw, 6rem)",          "$description": "40px to 96px. The landing page hero only: the page's single h1. Gold italic allowed (decision 28)." },
+      "display":    { "$value": "clamp(2.375rem, 1.8820rem + 2.022vw, 3.5rem)",       "$description": "38px to 56px. The landing page hero only: the page's single h1." },
       "title":      { "$value": "clamp(2.25rem, 1.264rem + 4.045vw, 4.5rem)",        "$description": "36px to 72px. The page title of an article or detail page: the page's single h1. Gold italic allowed (decision 28)." },
       "heading":    { "$value": "clamp(2rem, 1.4522rem + 2.247vw, 3.25rem)",         "$description": "32px to 52px. Section titles (h2). Gold italic allowed (decision 28)." },
       "subheading": { "$value": "clamp(1.375rem, 1.1559rem + 0.899vw, 1.875rem)",    "$description": "22px to 30px. Subsection titles (h3), e.g. form headings. Never gold: it can be smaller than 24px (decision 28)." },
@@ -31,14 +31,14 @@
       "lead":       { "$value": "clamp(0.9375rem, 0.8553rem + 0.337vw, 1.125rem)",   "$description": "15px to 18px. The intro paragraph under a page or section title." },
       "body":       { "$value": "clamp(0.9375rem, 0.9101rem + 0.112vw, 1rem)",       "$description": "15px to 16px. Body text." },
       "small":      { "$value": "clamp(0.8125rem, 0.7851rem + 0.112vw, 0.875rem)",   "$description": "13px to 14px. Secondary text: captions, meta, card descriptions." },
-      "overline":   { "$value": "clamp(0.6875rem, 0.6601rem + 0.112vw, 0.75rem)",   "$description": "11px to 12px. Uppercase labels above a title (eyebrows). Uppercase through font.text-transform.overline." },
-      "label":      { "$value": "clamp(0.8125rem, 0.7851rem + 0.112vw, 0.875rem)",   "$description": "13px to 14px. Button and navigation link text, one size for both. Uppercase through font.text-transform.label." },
+      "overline":   { "$value": "clamp(0.6875rem, 0.6601rem + 0.112vw, 0.75rem)",   "$description": "11px to 12px. Deprecated in v2, removed when no page uses it. Uppercase labels above a title (eyebrows). Uppercase through font.text-transform.overline." },
+      "label":      { "$value": "clamp(0.9375rem, 0.9101rem + 0.112vw, 1rem)",        "$description": "15px to 16px. Button and navigation link text, one size for both. Sentence case." },
       "field":      { "$value": "1rem",                                             "$description": "16px at every width. The value and placeholder inside form fields. Fixed at 16px because iOS Safari zooms the page when a field's text is under 16px, and body is 15px on phones. In rem, so it follows the browser's font size setting." },
       "quote":      { "$value": "clamp(1.125rem, 0.9059rem + 0.899vw, 1.625rem)",    "$description": "18px to 26px. The text of a quote, an insight or a cited statistic in the Highlight (decision 76): Syne, italic through font.style.quote. Never gold." }
     },
     "line-height": {
       "$type": "number",
-      "display":    { "$value": 1.05 },
+      "display":    { "$value": 1.08 },
       "title":      { "$value": 1.1 },
       "heading":    { "$value": 1.1 },
       "subheading": { "$value": 1.2 },
@@ -58,7 +58,7 @@
       "heading":    { "$value": 500 },
       "subheading": { "$value": 500 },
       "card-title": { "$value": 500 },
-      "lead":       { "$value": 300, "$description": "Light: the weight is what sets lead apart from body text." },
+      "lead":       { "$value": 400, "$description": "Regular, the same weight as body text. The size and the line height set lead apart." },
       "body":       { "$value": 400 },
       "small":      { "$value": 400 },
       "overline":   { "$value": 600 },
@@ -68,7 +68,7 @@
     },
     "letter-spacing": {
       "$type": "dimension",
-      "display":    { "$value": "-0.03em" },
+      "display":    { "$value": "-0.025em" },
       "title":      { "$value": "-0.025em" },
       "heading":    { "$value": "-0.025em" },
       "subheading": { "$value": "0" },
@@ -77,13 +77,13 @@
       "body":       { "$value": "0" },
       "small":      { "$value": "0" },
       "overline":   { "$value": "0.12em" },
-      "label":      { "$value": "0.06em" },
+      "label":      { "$value": "0" },
       "field":      { "$value": "0" },
       "quote":      { "$value": "0" }
     },
     "text-transform": {
-      "overline": { "$value": "uppercase", "$description": "Overline is always uppercase. Write the text in sentence case; the style makes it uppercase, so screen readers don't spell it out." },
-      "label":    { "$value": "uppercase", "$description": "Button and navigation link text is always uppercase. Write it in sentence case in the HTML." }
+      "overline": { "$value": "uppercase", "$description": "Deprecated in v2, removed when no page uses it. Overline is always uppercase. Write the text in sentence case; the style makes it uppercase, so screen readers don't spell it out." },
+      "label":    { "$value": "none", "$description": "Button and navigation link text is sentence case, as written in the HTML." }
     },
     "style": {
       "quote": { "$value": "italic", "$description": "Quote is always italic. Syne has no italic of its own, so the browser slants it." }
