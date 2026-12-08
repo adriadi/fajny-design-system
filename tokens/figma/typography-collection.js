@@ -12,17 +12,17 @@ const PLAN = {
     {
       "role": "display",
       "variable": "font/size/display",
-      "mobile": 38,
-      "desktop": 56,
+      "mobile": 42,
+      "desktop": 78,
       "family": "Syne",
       "style": "Medium",
-      "lineHeight": 108,
-      "lineHeightValue": 1.08,
+      "lineHeight": 105,
+      "lineHeightValue": 1.05,
       "weight": 500,
       "tracking": "-0.025em",
       "letterSpacing": -2.5,
       "textCase": "ORIGINAL",
-      "description": "38px to 56px. The landing page hero only: the page’s single h1.",
+      "description": "42px to 78px. The landing page hero only: the page’s single h1.",
       "sample": "Ship the thing. Then ship the next thing."
     },
     {
