@@ -551,7 +551,7 @@ variants.appendChild(frame);
 docSurface(frame, 'Light surface');
 const header = docFrame('states', 'HORIZONTAL', { itemSpacing: 48 });
 frame.appendChild(header);
-header.appendChild(await docText('Light surface', 'overline', 'color/text-muted', 120));
+header.appendChild(await docText('Light surface', 'small', 'color/text-muted', 120));
 for (const s of PLAN.states) header.appendChild(await docText(s, 'small', 'color/text-muted', S.width));
 for (const row of PLAN.types) {
   const line = docFrame(row.type, 'HORIZONTAL', { itemSpacing: 48 });

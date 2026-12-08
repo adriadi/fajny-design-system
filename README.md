@@ -37,7 +37,7 @@ Components use the roles, never the palette. The roles fall into five groups:
 
 | Group | Roles | What they're for |
 | --- | --- | --- |
-| Text | `text`, `text-muted`, `text-placeholder`, `text-emphasis` (deprecated in v2, decision 97), `text-on-action`, `text-on-accent`, `text-on-secondary` | What text is set in: one main colour, a muted one for secondary text, and the colours for text on fills. |
+| Text | `text`, `text-muted`, `text-placeholder`, `text-on-action`, `text-on-accent`, `text-on-secondary` | What text is set in: one main colour, a muted one for secondary text, and the colours for text on fills. |
 | Surfaces | `background`, `surface`, `surface-subtle`, `surface-highlight`, `surface-dark` | What content sits on: the page, cards, alternate sections, the light Highlight and every dark area. |
 | Lines and focus | `border`, `border-input`, `border-strong`, `border-rule`, `border-highlight`, `focus` | Dividers, input underlines, decorative rules and the keyboard focus ring. |
 | Actions | `action`, `action-hover`, `secondary`, `secondary-hover`, `accent` | Button fills, their hover, and the gold accent fill. |
@@ -47,7 +47,7 @@ Each role is `--fds-color-<role>` in CSS and `color/<role>` in Figma.
 
 ## Typography
 
-Components set text in twelve roles, never in a typeface or a size of their own. Each role has its family, size, line height, weight and letter spacing in CSS, and one text style in Figma.
+Components set text in eleven roles, never in a typeface or a size of their own. Each role has its family, size, line height, weight and letter spacing in CSS, and one text style in Figma.
 
 - **Specimen:** Interface text in every role, on a 390px and a 1280px screen, on a light and a dark surface.
 
@@ -123,7 +123,7 @@ Every section on a page has a title and a one-sentence subtitle, taken from the 
 | --- | --- |
 | Tokens Studio, from `tokens-studio.json` | `primitives`, `spacing`, `radius`, `focus`, `border-width` and `opacity` collections and the `shadow` effect styles |
 | Figma MCP, from `color-collection.js` | the `color` collection, with a `Light surface` and a `Dark surface` mode, and the Colors page |
-| Figma MCP, from `typography-collection.js` | the `typography` collection, with a `Mobile` and a `Desktop` mode, the 12 text styles, and the Typography page |
+| Figma MCP, from `typography-collection.js` | the `typography` collection, with a `Mobile` and a `Desktop` mode, the 11 text styles, and the Typography page |
 | Figma MCP, from `foundations-pages.js` | the Spacing, Corner radius and Shadows pages |
 | Figma MCP, from `button-component.js` | the Button component set and the Button page |
 | Figma MCP, from `input-component.js` | the Input component set and the Input page |
@@ -144,7 +144,7 @@ After any token change:
 7. Run `tokens/figma/input-component.js` the same way. It updates the Input component set in place: Type (Text, Select, Textarea, Password) × State (Default, Hover, Focus, Error, Disabled), with Label, Help and Error as text properties and Show help and Show error as switches, bound to the variables and the `small` and `field` text styles. Variants keep their IDs; their layers are rebuilt on every run. Then it rebuilds the Input page around the set: its purpose from `docs/input.md`, the set, then "Variants" on a light surface. Running it again is safe.
 8. Run `tokens/figma/image-component.js` the same way. It updates the Image component in place (a 16:10 frame with a placeholder fill, no radius of its own) and rebuilds the Image page: the component and the export sizes from `docs/image.md`.
 9. Run `tokens/figma/card-component.js` the same way, after the Image. It updates the Card component set in place: Image × Link × Style, and for a linked card the Default, Hover, Focus and Active states, with Overline, Title, Text and Meta as text properties. The card with an image nests the Image component. Then it rebuilds the Card page: the set, then "Variants" on the page background, a subtle surface and a dark surface. Running it again is safe.
-10. Run `tokens/figma/tag-component.js` the same way, after the Image (the photo example nests it). It updates the Tag component set in place: Style (Default, Accent, Filled) × Muted, with a Label text property and a Show dot switch, every fill, stroke, padding, radius and the overline text style bound to variables, and rebuilds the Tag page: the set, then "Variants" on the page background, a subtle surface, a dark surface and over a photo.
+10. Run `tokens/figma/tag-component.js` the same way, after the Image (the photo example nests it). It updates the Tag component set in place: Style (Default, Accent, Filled) × Muted, with a Label text property and a Show dot switch, every fill, stroke, padding, radius and the small text style bound to variables, and rebuilds the Tag page: the set, then "Variants" on the page background, a subtle surface, a dark surface and over a photo.
 11. Run `tokens/figma/navigation-component.js` the same way, after the Button. It updates the Navigation component set in place: Type (Full, Minimal) × Layout (Wide, Collapsed) × Menu (Closed, Open), with a Brand text property, the call to action an instance of the Button (Primary, Navigation size), and rebuilds the Navigation page: the set, then "Variants" on the page background and a dark surface.
 12. Run `tokens/figma/highlight-component.js` the same way, after `typography-collection.js` (it uses the `quote` text style). It updates the Highlight component set in place: Variant (Light, Dark), with Quote, Source, Show icon, Show source and the dark variant's Label, Title and paragraphs as properties, and rebuilds the Highlight page: the set, then "Variants" on the page background, a subtle surface and a dark surface.
 
@@ -157,7 +157,7 @@ Known limitation: shadow colours are hex values (navy-900 with its opacity), not
 Text styles take their size from the `typography` mode of the frame they sit in: set a frame to `Mobile` or `Desktop`. Line height and letter spacing are percentages on the style (decision 47), so they follow the size in both modes. Known limitations of typography in Figma:
 
 - Sizes exist at 390px and 1280px only; the fluid sizes in between are code only.
-- Gold italic emphasis in headings is retired (decision 97): `color-text-emphasis` is deprecated and no page should use it.
+- Gold italic emphasis in headings is retired (decision 97) and its colour role, `color-text-emphasis`, is removed (decision 104).
 - Font sizes are px at a 16px root; the browser's font size setting and the fallback fonts are code only.
 
 ## License

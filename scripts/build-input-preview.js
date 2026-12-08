@@ -98,7 +98,7 @@ ${forced}
 /* Preview layout */
 body { margin: 0; background: var(--fds-color-background); color: var(--fds-color-text); font-family: var(--fds-font-family-small); }
 .panel { box-sizing: border-box; width: max-content; min-width: 100%; padding: var(--fds-space-6); }
-.panel h2 { margin: 0 0 var(--fds-space-4); font: var(--fds-font-weight-overline) var(--fds-font-size-overline)/var(--fds-font-line-height-overline) var(--fds-font-family-overline); letter-spacing: var(--fds-font-letter-spacing-overline); text-transform: uppercase; }
+.panel h2 { margin: 0 0 var(--fds-space-4); font: var(--fds-font-weight-small) var(--fds-font-size-small)/var(--fds-font-line-height-small) var(--fds-font-family-small); letter-spacing: var(--fds-font-letter-spacing-small) }
 .try form { display: grid; gap: var(--fds-space-6); width: calc(var(--fds-space-30) * 4); }
 .try form > .fds-button { justify-self: start; }
 .try output { font-size: var(--fds-font-size-small); color: var(--fds-color-text-muted); }

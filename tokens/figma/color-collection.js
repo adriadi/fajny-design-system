@@ -35,15 +35,6 @@ const PLAN = {
       "description": "Input placeholders (decision 19). Forms appear only on light surfaces. Light surfaces only."
     },
     {
-      "name": "color/text-emphasis",
-      "light": "gold/800",
-      "dark": "gold/500",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "description": "Deprecated in v2, removed when no page uses it. Gold italic words in headings (decisions 18 and 28). It passes AA only as large text (4.3:1 on white), so it was allowed only in display, title and heading. On a dark surface it becomes color-text-emphasis-on-dark."
-    },
-    {
       "name": "color/text-on-action",
       "light": "sand/50",
       "dark": "navy/900",
@@ -257,7 +248,6 @@ const PLAN = {
           "color/text",
           "color/text-muted",
           "color/text-placeholder",
-          "color/text-emphasis",
           "color/text-on-action",
           "color/text-on-accent",
           "color/text-on-secondary"
@@ -608,7 +598,7 @@ async function docSection(parent, title, subtitle, level) {
       docSurface(surface, mode);
       surface.counterAxisSizingMode = 'FIXED';
       surface.resize(624, surface.height);
-      surface.appendChild(await docText(mode, 'overline', 'color/text-muted'));
+      surface.appendChild(await docText(mode, 'small', 'color/text-muted'));
       for (const name of group.roles) {
         const r = roleBy[name];
         const line = docFrame(name, 'HORIZONTAL', { itemSpacing: 20 });

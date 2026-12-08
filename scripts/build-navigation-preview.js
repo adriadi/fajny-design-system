@@ -57,7 +57,7 @@ ${nav}
 /* Preview layout: the bars sit in frames instead of sticking to the top of the page. */
 body { margin: 0; background: var(--fds-color-background); color: var(--fds-color-text); font-family: var(--fds-font-family-small); }
 .panel { padding: var(--fds-space-8) var(--fds-space-6); }
-.panel h2 { margin: 0 0 var(--fds-space-4); font: var(--fds-font-weight-overline) var(--fds-font-size-overline)/var(--fds-font-line-height-overline) var(--fds-font-family-overline); letter-spacing: var(--fds-font-letter-spacing-overline); text-transform: uppercase; }
+.panel h2 { margin: 0 0 var(--fds-space-4); font: var(--fds-font-weight-small) var(--fds-font-size-small)/var(--fds-font-line-height-small) var(--fds-font-family-small); letter-spacing: var(--fds-font-letter-spacing-small) }
 .panel .note { margin: var(--fds-space-6) 0 var(--fds-space-3); font-size: var(--fds-font-size-small); font-weight: var(--fds-font-weight-small); color: var(--fds-color-text-muted); }
 .frame { position: relative; max-width: calc(var(--fds-space-30) * 8); border: var(--fds-border-width-default) solid var(--fds-color-border); background: var(--fds-color-surface-subtle); }
 .frame.phone { width: calc(var(--fds-space-30) * 3 + var(--fds-space-10)); max-width: 100%; min-height: calc(var(--fds-space-30) * 3); }

@@ -39,7 +39,7 @@ const PLAN = {
     "styles": {
       "quote": "quote",
       "cite": "small",
-      "label": "overline",
+      "label": "small",
       "title": "subheading",
       "text": "body"
     },
@@ -397,7 +397,7 @@ for (const [name, mode, fillRole] of [['Page background', 'Light surface', null]
   variantsSection.appendChild(frame);
   docSurface(frame, mode);
   if (fillRole) frame.fills = [docPaint(fillRole)];
-  frame.appendChild(await docText(name, 'overline', 'color/text-muted'));
+  frame.appendChild(await docText(name, 'small', 'color/text-muted'));
   await note(frame, 'Light: a quote with its source, no icon');
   frame.appendChild(instance('Light'));
   await note(frame, 'Light: a cited statistic');

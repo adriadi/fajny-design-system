@@ -146,7 +146,7 @@ body { margin: 0; background: var(--fds-color-background); color: var(--fds-colo
 .panel { padding: var(--fds-space-8) var(--fds-space-6); background: var(--fds-color-background); }
 .panel.subtle { background: var(--fds-color-surface-subtle); }
 .panel.fds-surface-dark { background: var(--fds-color-surface-dark); }
-.panel h2 { margin: 0 0 var(--fds-space-4); font: var(--fds-font-weight-overline) var(--fds-font-size-overline)/var(--fds-font-line-height-overline) var(--fds-font-family-overline); letter-spacing: var(--fds-font-letter-spacing-overline); text-transform: uppercase; }
+.panel h2 { margin: 0 0 var(--fds-space-4); font: var(--fds-font-weight-small) var(--fds-font-size-small)/var(--fds-font-line-height-small) var(--fds-font-family-small); letter-spacing: var(--fds-font-letter-spacing-small) }
 .panel .note { margin: var(--fds-space-6) 0 var(--fds-space-3); font-size: var(--fds-font-size-small); font-weight: var(--fds-font-weight-small); color: var(--fds-color-text-muted); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(var(--fds-space-30) * 2.5)), 1fr)); gap: var(--fds-space-6); align-items: stretch; }
 </style>

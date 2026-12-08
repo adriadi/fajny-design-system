@@ -6,13 +6,11 @@
     "text":                  { "$value": "{navy.900}",       "$description": "All text: headings, body, labels, links, eyebrows, metric numbers. The only main text colour (decision 20). On a dark surface it becomes color-text-on-dark." },
     "text-muted":            { "$value": "{stone.600}",      "$description": "Secondary text: captions, meta, hints. 4.85:1 or better on every light background. On a dark surface it becomes color-text-muted-on-dark." },
     "text-placeholder":      { "$value": "{color.text-muted}", "$description": "Input placeholders (decision 19). Forms appear only on light surfaces." },
-    "text-emphasis":         { "$value": "{gold.800}",       "$description": "Deprecated in v2, removed when no page uses it. Gold italic words in headings (decisions 18 and 28). It passes AA only as large text (4.3:1 on white), so it was allowed only in display, title and heading. On a dark surface it becomes color-text-emphasis-on-dark." },
     "text-on-action":        { "$value": "{sand.50}",        "$description": "Text on color-action and color-action-hover. On a dark surface, where the action turns gold, it becomes color-text-on-accent." },
     "text-on-accent":        { "$value": "{navy.900}",       "$description": "Text on gold fills (color-accent, color-action-on-dark). Always navy, on every surface: sand on gold is 1.6:1." },
 
     "text-on-dark":          { "$value": "{sand.50}",        "$description": "Value of color-text inside a dark surface. Not referenced by components. 10.01:1 on color-surface-dark." },
     "text-muted-on-dark":    { "$value": "{sand.400}",       "$description": "Value of color-text-muted inside a dark surface. Not referenced by components. 6.25:1 on color-surface-dark." },
-    "text-emphasis-on-dark": { "$value": "{gold.500}",       "$description": "Deprecated in v2, removed when no page uses it. Value of color-text-emphasis inside a dark surface. Not referenced by components. 6.11:1 on color-surface-dark." },
 
     "background":            { "$value": "{white}",          "$description": "Page background: white, like the product screenshots." },
     "surface":               { "$value": "{white}",          "$description": "Cards and raised panels." },

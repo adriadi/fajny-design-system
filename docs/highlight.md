@@ -22,7 +22,7 @@ The light variant is always light, even inside a dark surface, and the dark vari
 | Body | `<div class="fds-highlight__body">` | light | Holds the quote and the source, so the icon sits beside both. |
 | Quote | `<blockquote class="fds-highlight__quote">` | light | The text, in the `quote` role. For an insight with no source, a `<p>` does the same. |
 | Source | `<figcaption class="fds-highlight__cite">` | light | Who said it, or where the figure comes from, in the `small` role and `color-text-muted`. Omit it for an insight. |
-| Label | `<p class="fds-highlight__label">` | dark | The `overline` role, in sentence case: the role makes it uppercase. The role is deprecated in v2 (decision 98); the label stays until it is removed. |
+| Label | `<p class="fds-highlight__label">` | dark | The `small` role, in sentence case (decision 104). |
 | Title | `<h3 class="fds-highlight__title">` | dark | The `subheading` role. The heading level is the page's: use the one that fits its outline. |
 | Text | `<p class="fds-highlight__text">` | dark | The `body` role in `color-text-muted`. One or two paragraphs. |
 

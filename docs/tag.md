@@ -51,7 +51,7 @@ The border is decorative (a tag is read by its text), so it has no contrast mini
 
 ## Type and size
 
-One size for every tag: the `overline` text role (deprecated in v2, decision 98; Tag uses it until the role is removed) (11px at 390px, growing to 12px at 1280px; Inter 600; uppercase; 0.12em), padding `space-1` above and below and `space-3` at the sides, a `border-width.default` border, `radius-pill`, and `space-2` between the dot and the label. The tag is about 26px tall. Don't set another size, even for a tag over a photo.
+One size for every tag: the `small` text role (13px at 390px, growing to 14px at 1280px; Inter 400; sentence case; no letter spacing; decision 104), padding `space-1` above and below and `space-3` at the sides, a `border-width.default` border, `radius-pill`, and `space-2` between the dot and the label. The tag is about 26px tall. Don't set another size, even for a tag over a photo.
 
 The tag stays on one line (`white-space: nowrap`): keep labels short, two or three words.
 

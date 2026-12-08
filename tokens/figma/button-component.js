@@ -370,7 +370,7 @@ for (const mode of ['Light surface', 'Dark surface']) {
 
   const header = docFrame('states', 'HORIZONTAL', { itemSpacing: 0 });
   frame.appendChild(header);
-  header.appendChild(await docText(mode, 'overline', 'color/text-muted', 120));
+  header.appendChild(await docText(mode, 'small', 'color/text-muted', 120));
   for (const s of PLAN.states) header.appendChild(await docText(s, 'small', 'color/text-muted', 220));
 
   for (const row of PLAN.variants) {

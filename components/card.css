@@ -105,12 +105,11 @@
 .fds-card__overline {
   margin: 0 0 var(--fds-space-3);
   color: var(--fds-color-text-muted);
-  font-family: var(--fds-font-family-overline);
-  font-size: var(--fds-font-size-overline);
-  line-height: var(--fds-font-line-height-overline);
-  font-weight: var(--fds-font-weight-overline);
-  letter-spacing: var(--fds-font-letter-spacing-overline);
-  text-transform: var(--fds-font-text-transform-overline);
+  font-family: var(--fds-font-family-small);
+  font-size: var(--fds-font-size-small);
+  line-height: var(--fds-font-line-height-small);
+  font-weight: var(--fds-font-weight-small);
+  letter-spacing: var(--fds-font-letter-spacing-small);
 }
 
 .fds-card__title {

@@ -34,7 +34,7 @@ const PLAN = {
     "gap": "space/2",
     "radius": "radius/pill",
     "strokeWeight": "border-width/default",
-    "textStyle": "overline",
+    "textStyle": "small",
     "dotSize": "space/2",
     "photoInset": "space/4",
     "photoWidth": 360,
@@ -297,7 +297,7 @@ if (!set) {
   for (const comp of fresh) set.appendChild(comp);
 }
 ids.created = fresh.map((c) => c.id);
-set.description = 'A static label in a pill, in one size: never clickable, so it has no hover, focus or pressed state. Default (follows the surface), Accent (gold on a solid dark fill, dark surfaces only), Filled (gold fill) and Muted (pushed back by colour, not opacity). Show dot adds a status dot, for light surfaces. Decisions 69, 70. Bound to the color, spacing, radius and border-width variables and the overline text style. Same as components/tag.css.';
+set.description = 'A static label in a pill, in one size: never clickable, so it has no hover, focus or pressed state. Default (follows the surface), Accent (gold on a solid dark fill, dark surfaces only), Filled (gold fill) and Muted (pushed back by colour, not opacity). Show dot adds a status dot, for light surfaces. Decisions 69, 70. Bound to the color, spacing, radius and border-width variables and the small text style. Same as components/tag.css.';
 
 // Text and boolean properties: found by name, created once, then every variant's layers point to them.
 const propKey = (name, type, val) => Object.keys(set.componentPropertyDefinitions).find((k) => k.split('#')[0] === name)
@@ -386,7 +386,7 @@ for (const [name, mode, fillRole] of PLAN.surfaces) {
   variantsSection.appendChild(frame);
   docSurface(frame, mode);
   if (fillRole) frame.fills = [docPaint(fillRole)];
-  frame.appendChild(await docText(name, 'overline', 'color/text-muted'));
+  frame.appendChild(await docText(name, 'small', 'color/text-muted'));
   await tagRow(frame, 'Default: a topic, a role and a year', [['Default', 'No', 'Design process'], ['Default', 'No', 'Lead designer'], ['Default', 'No', '2026']]);
   if (!dark) await tagRow(frame, 'Default with a status dot', [['Default', 'No', 'Open to new work', true]]);
   await tagRow(frame, 'Filled (selected or current) and Muted (pushed back)', [['Filled', 'No', dark ? 'Selected topic' : 'Selected topic'], ['Default', 'Yes', 'Other topic'], ['Default', 'No', 'Another topic']]);
@@ -400,7 +400,7 @@ for (const [name, mode, fillRole] of PLAN.surfaces) {
 const photoFrame = docFrame('On a photo', 'VERTICAL', { itemSpacing: 24, paddingTop: 40, paddingBottom: 40, paddingLeft: 40, paddingRight: 40 });
 variantsSection.appendChild(photoFrame);
 docSurface(photoFrame, 'Light surface');
-photoFrame.appendChild(await docText('On a photo', 'overline', 'color/text-muted'));
+photoFrame.appendChild(await docText('On a photo', 'small', 'color/text-muted'));
 photoFrame.appendChild(await docText('A tag over a picture is a tag that is itself a dark surface, so its text stays readable on any photo.', 'small', 'color/text-muted'));
 const photo = docFrame('photo', 'VERTICAL', {});
 photoFrame.appendChild(photo);

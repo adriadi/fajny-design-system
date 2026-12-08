@@ -138,22 +138,6 @@ const PLAN = {
       "sample": "Last edited on 12 March 2026 by someone who definitely knew what they were doing. Every version stays for 90 days, just in case."
     },
     {
-      "role": "overline",
-      "variable": "font/size/overline",
-      "mobile": 11,
-      "desktop": 12,
-      "family": "Inter",
-      "style": "Semi Bold",
-      "lineHeight": 130,
-      "lineHeightValue": 1.3,
-      "weight": 600,
-      "tracking": "0.12em",
-      "letterSpacing": 12,
-      "textCase": "UPPER",
-      "description": "11px to 12px. Deprecated in v2, removed when no page uses it. Uppercase labels above a title (eyebrows). Uppercase through font.text-transform.overline.",
-      "sample": "Account settings · Passwords, sign-ins and that old laptop you forgot about"
-    },
-    {
       "role": "label",
       "variable": "font/size/label",
       "mobile": 15,
@@ -204,7 +188,7 @@ const PLAN = {
   ],
   "page": {
     "name": "Typography",
-    "subtitle": "Twelve text roles: ten for text, label for button and navigation link text, and field for the text inside form fields.",
+    "subtitle": "Eleven text roles: nine for text, label for button and navigation link text, and field for the text inside form fields.",
     "specimenSubtitle": "Interface text in every role, on a 390px and a 1280px screen, on a light and a dark surface.",
     "widths": {
       "Mobile": 390,
@@ -221,7 +205,7 @@ const PLAN = {
       ]
     ],
     "label": {
-      "style": "overline",
+      "style": "small",
       "color": "color/text-muted"
     },
     "text": "color/text"
@@ -421,7 +405,7 @@ roles.appendChild(table);
 const COLUMNS = [['Role', 160], ['What it’s for', 640], ['Family', 200], ['Size, 390 → 1280px', 200], ['Line height', 140], ['Letter spacing', 160]];
 const header = docFrame('header', 'HORIZONTAL', { itemSpacing: 24 });
 table.appendChild(header);
-for (const [label, width] of COLUMNS) header.appendChild(await docText(label, 'overline', 'color/text-muted', width));
+for (const [label, width] of COLUMNS) header.appendChild(await docText(label, 'small', 'color/text-muted', width));
 for (const r of PLAN.roles) {
   const row = docFrame(r.role, 'HORIZONTAL', { itemSpacing: 24 });
   table.appendChild(row);

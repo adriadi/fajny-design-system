@@ -39,7 +39,6 @@ const SAMPLES = {
   lead: { text: "Plan your projects, invite your team and keep every decision where you can find it again. Changes save themselves, so you don't have to." },
   body: { text: 'Every project gets its own people, files and settings. Invite someone by email, decide what they can touch, and take the keys back whenever you like. Nothing leaves the room until you say so.' },
   small: { text: 'Last edited on 12 March 2026 by someone who definitely knew what they were doing. Every version stays for 90 days, just in case.' },
-  overline: { text: 'Account settings · Passwords, sign-ins and that old laptop you forgot about' },
   label: { text: 'Continue' },
   field: { text: 'name@example.com' },
   quote: { text: 'Nothing ships unless the person it is for can understand it on day one.' },
@@ -124,7 +123,7 @@ const plan = {
     widths: { Mobile: 390, Desktop: 1280 },
     // [color mode, frame background]: text colours come from the roles and switch with the mode.
     surfaces: [['Light surface', 'color/background'], ['Dark surface', 'color/surface-dark']],
-    label: { style: 'overline', color: 'color/text-muted' },
+    label: { style: 'small', color: 'color/text-muted' },
     text: 'color/text',
   },
 };
@@ -192,7 +191,7 @@ roles.appendChild(table);
 const COLUMNS = [['Role', 160], ['What it’s for', 640], ['Family', 200], ['Size, 390 → 1280px', 200], ['Line height', 140], ['Letter spacing', 160]];
 const header = docFrame('header', 'HORIZONTAL', { itemSpacing: 24 });
 table.appendChild(header);
-for (const [label, width] of COLUMNS) header.appendChild(await docText(label, 'overline', 'color/text-muted', width));
+for (const [label, width] of COLUMNS) header.appendChild(await docText(label, 'small', 'color/text-muted', width));
 for (const r of PLAN.roles) {
   const row = docFrame(r.role, 'HORIZONTAL', { itemSpacing: 24 });
   table.appendChild(row);

@@ -7,7 +7,6 @@
 export const DARK_SURFACE = {
   'color-text': 'color-text-on-dark',
   'color-text-muted': 'color-text-muted-on-dark',
-  'color-text-emphasis': 'color-text-emphasis-on-dark',
   'color-border': 'color-border-on-dark',
   'color-border-rule': 'color-border-rule-on-dark',
   'color-focus': 'color-focus-on-dark',
@@ -46,7 +45,6 @@ export const PAIRS = [
   ['color-text', [...ALL_LIGHT, ...DARK], 4.5],
   ['color-text-muted', [...ALL_LIGHT, ...DARK], 4.5],
   ['color-text-placeholder', LIGHT, 4.5],
-  ['color-text-emphasis', [...LIGHT, ...DARK], 3],
   // Gold text on the solid dark fill of the accent Tag (decision 70). Not a text colour on light surfaces.
   ['color-accent', DARK, 4.5],
   ['color-error', LIGHT, 4.5],
