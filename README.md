@@ -40,7 +40,7 @@ Components use the roles, never the palette. The roles fall into five groups:
 | Text | `text`, `text-muted`, `text-placeholder`, `text-on-action`, `text-on-accent`, `text-on-secondary` | What text is set in: one main colour, a muted one for secondary text, and the colours for text on fills. |
 | Surfaces | `background`, `surface`, `surface-subtle`, `surface-highlight`, `surface-dark` | What content sits on: the page, cards, alternate sections, the light Highlight and every dark area. |
 | Lines and focus | `border`, `border-input`, `border-strong`, `border-rule`, `border-highlight`, `focus` | Dividers, input underlines, decorative rules and the keyboard focus ring. |
-| Actions | `action`, `action-hover`, `secondary`, `secondary-hover`, `accent` | Button fills, their hover, and the gold accent fill. |
+| Actions | `action`, `action-hover`, `secondary`, `secondary-hover`, `accent` | Button fills, their hover, and the accent fill. |
 | Status | `error`, `success` | The only error and success colours, on light surfaces only. |
 
 Each role is `--fds-color-<role>` in CSS and `color/<role>` in Figma.

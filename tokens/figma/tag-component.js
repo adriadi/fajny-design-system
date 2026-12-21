@@ -297,7 +297,7 @@ if (!set) {
   for (const comp of fresh) set.appendChild(comp);
 }
 ids.created = fresh.map((c) => c.id);
-set.description = 'A static label in a pill, in one size: never clickable, so it has no hover, focus or pressed state. Default (follows the surface), Accent (gold on a solid dark fill, dark surfaces only), Filled (gold fill) and Muted (pushed back by colour, not opacity). Show dot adds a status dot, for light surfaces. Decisions 69, 70. Bound to the color, spacing, radius and border-width variables and the small text style. Same as components/tag.css.';
+set.description = 'A static label in a pill, in one size: never clickable, so it has no hover, focus or pressed state. Default (follows the surface), Accent (linen on a solid dark fill, dark surfaces only), Filled (accent fill) and Muted (pushed back by colour, not opacity). Show dot adds a status dot, for light surfaces. Decisions 69, 70. Bound to the color, spacing, radius and border-width variables and the small text style. Same as components/tag.css.';
 
 // Text and boolean properties: found by name, created once, then every variant's layers point to them.
 const propKey = (name, type, val) => Object.keys(set.componentPropertyDefinitions).find((k) => k.split('#')[0] === name)

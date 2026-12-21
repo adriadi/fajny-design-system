@@ -19,7 +19,7 @@ const PLAN = {
     {
       "name": "color/text-muted",
       "light": "stone/600",
-      "dark": "sand/400",
+      "dark": "cobalt/100",
       "scopes": [
         "TEXT_FILL"
       ],
@@ -41,16 +41,16 @@ const PLAN = {
       "scopes": [
         "TEXT_FILL"
       ],
-      "description": "Text on color-action and color-action-hover: linen, 7.50:1 and 9.41:1. On a dark surface, where the action turns linen, it becomes color-text-on-accent."
+      "description": "Text on color-action and color-action-hover: linen, 7.50:1 and 9.41:1. On a dark surface, where the action turns linen, it becomes color-text-on-accent-on-dark."
     },
     {
       "name": "color/text-on-accent",
-      "light": "navy/900",
+      "light": "linen/50",
       "dark": "navy/900",
       "scopes": [
         "TEXT_FILL"
       ],
-      "description": "Text on gold fills (color-accent) and on the linen and white action fills inside a dark surface (color-action-on-dark, color-action-hover-on-dark). Always navy, on every surface: linen on gold is 1.64:1."
+      "description": "Text on color-accent: linen on cobalt, 7.50:1. On a dark surface, where the accent turns linen, it becomes color-text-on-accent-on-dark."
     },
     {
       "name": "color/background",
@@ -207,13 +207,13 @@ const PLAN = {
     },
     {
       "name": "color/accent",
-      "light": "gold/500",
-      "dark": "gold/500",
+      "light": "cobalt/700",
+      "dark": "linen/50",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Brand gold fill: accent button background, secondary-link underline. Text on it: color-text-on-accent. Not a text colour on light backgrounds."
+      "description": "Accent fill: the card hover badge and the filled Tag, and the text and border of the accent Tag. Text on it: color-text-on-accent. On a dark surface it becomes color-action-on-dark (linen)."
     },
     {
       "name": "color/error",
@@ -278,7 +278,7 @@ const PLAN = {
       },
       {
         "name": "Actions",
-        "purpose": "Button fills, their hover, and the gold accent fill.",
+        "purpose": "Button fills, their hover, and the accent fill.",
         "roles": [
           "color/action",
           "color/action-hover",
@@ -311,7 +311,7 @@ const PLAN = {
       {
         "name": "cobalt/100",
         "hex": "#CCDCF2",
-        "description": "Secondary button hover."
+        "description": "Secondary button hover; muted text on dark surfaces."
       },
       {
         "name": "cobalt/300",
@@ -334,19 +334,9 @@ const PLAN = {
         "description": "Quiet surfaces, and text and actions on dark surfaces."
       },
       {
-        "name": "gold/500",
-        "hex": "#E8B84B",
-        "description": "Brand gold. Fills and accents on light backgrounds; text only on navy."
-      },
-      {
         "name": "sand/300",
         "hex": "#D9D1C5",
         "description": ""
-      },
-      {
-        "name": "sand/400",
-        "hex": "#C8C0B4",
-        "description": "Muted text on dark surfaces."
       },
       {
         "name": "stone/400",

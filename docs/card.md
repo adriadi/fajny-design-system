@@ -9,7 +9,7 @@ A block that groups a title with its text, and often leads to one page. Two part
 | Card | `<article class="fds-card">` | — |
 | Media | `<div class="fds-card__media">`, first in the card, with `fds-card--image` on the card: holds the image and the badge | yes |
 | Image | `<img class="fds-image">` in the media (see `docs/image.md`) | yes |
-| Badge | `<span class="fds-card__badge" aria-hidden="true">` in the media, with the arrow icon: a gold circle that shows on hover | only on a linked card with an image |
+| Badge | `<span class="fds-card__badge" aria-hidden="true">` in the media, with the arrow icon: a circle that shows on hover | only on a linked card with an image |
 | Body | `<div class="fds-card__body">` | — |
 | Overline | `<p class="fds-card__overline">` | yes |
 | Title | `<h2>`–`<h4>` `class="fds-card__title"`: the level follows the page's outline | **no** |
@@ -28,15 +28,15 @@ Cards in a row are as tall as the tallest; the footer sits at the bottom of each
 | | Class | Use it for |
 | --- | --- | --- |
 | Text only | `fds-card` | Articles, notes, quotes, anything without a picture. |
-| With an image | `fds-card fds-card--image` | Case studies, projects: an Image on top, at 16:10. A linked one shows the gold badge on hover. |
+| With an image | `fds-card fds-card--image` | Case studies, projects: an Image on top, at 16:10. A linked one shows the badge on hover. |
 | Default | — | Every card, on any surface. It's always white with dark text: inside `.fds-surface-dark` it brings back the light roles for itself. |
 | Secondary | `fds-card--dark` | A quieter card for a dark surface, such as a row of experience cards: a diagonal sheen of light over the surface, strongest at the top left corner and fading to nothing at the bottom right, and a border; no fill of its own. Choose it on purpose; nothing switches a card to it by itself. Not for light surfaces: there the sheen can't be seen. |
 
 ## The hover badge
 
-A linked card with an image shows a gold circle with an arrow at the bottom right of the image, half on the picture and half on the body, when the card is hovered or focused. It's decoration: it's hidden from screen readers (`aria-hidden="true"`), because the title and "Read more" already say the card is a link. It's 40px (`space-10`), filled with `color-accent` and the arrow in `color-text-on-accent`, and it fades and scales in with the card's lift. Under reduced motion it still appears, without the fade or the scale. It shows only on a linked card with an image: not on a text card, and not on a card that isn't a link.
+A linked card with an image shows a circle with an arrow at the bottom right of the image, half on the picture and half on the body, when the card is hovered or focused. It's decoration: it's hidden from screen readers (`aria-hidden="true"`), because the title and "Read more" already say the card is a link. It's 40px (`space-10`), filled with `color-accent` (cobalt) and the arrow in `color-text-on-accent` (linen), and it fades and scales in with the card's lift. Under reduced motion it still appears, without the fade or the scale. It shows only on a linked card with an image: not on a text card, and not on a card that isn't a link.
 
-Gold is rare in the system (decision 51); this is a deliberate exception, and the reason the badge shows on hover only.
+The badge shows on hover only, so the accent stays rare on the card. The default card is always light, so its badge stays cobalt with a linen arrow inside a dark surface too.
 
 ## A linked card
 
@@ -68,8 +68,8 @@ The lift, the shadow and the badge take `duration-base` with `easing-standard`. 
 | Pair | Default card | Secondary card, at the peak of the sheen |
 | --- | --- | --- |
 | Title, `color-text` | 11.27:1 | 5.89:1 |
-| Overline, text and meta, `color-text-muted` | 5.91:1 | 3.68:1, under the 4.5:1 minimum |
-| Arrow on the badge, `color-text-on-accent` on `color-accent` | 6.11:1 | 6.11:1 |
+| Overline, text and meta, `color-text-muted` | 5.91:1 | 4.76:1 |
+| Arrow on the badge, `color-text-on-accent` on `color-accent` | 7.50:1 | 10.02:1, if a secondary card ever carries a badge (linen pill, navy arrow) |
 
 The border is decorative: a linked card is found by its heading link, not by its outline.
 

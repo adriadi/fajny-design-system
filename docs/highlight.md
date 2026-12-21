@@ -69,7 +69,7 @@ Every pair passes WCAG AA.
 | Light | quote and icon, `color-text` on `color-surface-highlight` | 9.64:1 |
 | Light | source, `color-text-muted` on `color-surface-highlight` | 5.05:1 |
 | Dark | label and title, `color-text` (light) on `color-surface-dark` | 7.50:1 |
-| Dark | text, `color-text-muted` (light) on `color-surface-dark` | 4.68:1 |
+| Dark | text, `color-text-muted` (light) on `color-surface-dark` | 6.06:1 |
 
 The light variant's rule is decorative: 2.21:1 against its fill (decision 31). The fill and the italic type already set the quote apart; the rule carries no meaning of its own.
 

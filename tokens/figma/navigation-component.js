@@ -351,7 +351,7 @@ if (!set) {
   for (const comp of fresh) set.appendChild(comp);
 }
 ids.created = fresh.map((c) => c.id);
-set.description = 'The bar at the top of a page: full (brand, links, a call to action that is a Button) or minimal (a brand name and a back link). When the links do not fit they sit in a drawer behind a menu button: Layout=Collapsed, Menu=Closed or Open. The current page has a 1.5px color-border-rule underline (navy; gold on a dark surface) and aria-current="page" in code. Decisions 72, 73. Bound to the color, spacing and border-width variables, the shadow-md effect style and the label text style. Same as components/navigation.css.';
+set.description = 'The bar at the top of a page: full (brand, links, a call to action that is a Button) or minimal (a brand name and a back link). When the links do not fit they sit in a drawer behind a menu button: Layout=Collapsed, Menu=Closed or Open. The current page has a 1.5px color-border-rule underline (navy; linen on a dark surface) and aria-current="page" in code. Decisions 72, 73. Bound to the color, spacing and border-width variables, the shadow-md effect style and the label text style. Same as components/navigation.css.';
 
 // A text property for the brand name, found by name, created once, then every variant's layer points to it.
 const brandKey = Object.keys(set.componentPropertyDefinitions).find((k) => k.split('#')[0] === S.props.brand)
@@ -436,7 +436,7 @@ const dark = docFrame('Dark surface', 'VERTICAL', { itemSpacing: 24, paddingTop:
 variantsSection.appendChild(dark);
 docSurface(dark, 'Dark surface');
 dark.appendChild(await docText('Dark surface', 'small', 'color/text-muted'));
-await note(dark, 'Full and minimal on a dark surface: the roles switch, the call to action turns gold, the current link and its underline turn gold');
+await note(dark, 'Full and minimal on a dark surface: the roles switch, the call to action turns linen, the current link and its underline turn linen');
 const [cc, cid] = docModeOf('color', S.darkMode);
 for (const v of [PLAN.variants[0], PLAN.variants[3]]) {
   const inst = instance(v);

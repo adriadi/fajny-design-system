@@ -10,14 +10,12 @@
 :root {
   --fds-navy-900: #1b3a6b; /** Brand navy. The one text colour (decision 20). */
   --fds-cobalt-50: #e6eef9; /** Secondary button fill; the light Highlight background. */
-  --fds-cobalt-100: #ccdcf2; /** Secondary button hover. */
+  --fds-cobalt-100: #ccdcf2; /** Secondary button hover; muted text on dark surfaces. */
   --fds-cobalt-300: #7fa3d9; /** The light Highlight rule; the secondary button border. */
   --fds-cobalt-700: #0047ab; /** Brand cobalt. Actions, focus, decorative rules and every dark surface. */
   --fds-cobalt-800: #003a8c; /** Hover on cobalt fills; decorative dividers on dark surfaces. */
   --fds-linen-50: #faf0e6; /** Quiet surfaces, and text and actions on dark surfaces. */
-  --fds-gold-500: #e8b84b; /** Brand gold. Fills and accents on light backgrounds; text only on navy. */
   --fds-sand-300: #d9d1c5;
-  --fds-sand-400: #c8c0b4; /** Muted text on dark surfaces. */
   --fds-stone-400: #8c8274; /** Input underlines. */
   --fds-stone-600: #6b6359; /** Muted text. */
   --fds-white: #ffffff;
@@ -106,10 +104,11 @@
   --fds-font-style-quote: italic; /** Quote is always italic. Syne has no italic of its own, so the browser slants it. */
   --fds-color-text: var(--fds-navy-900); /** All text: headings, body, labels, links, eyebrows, metric numbers. The only main text colour (decision 20). On a dark surface it becomes color-text-on-dark. */
   --fds-color-text-muted: var(--fds-stone-600); /** Secondary text: captions, meta, hints. 4.85:1 or better on every light background. On a dark surface it becomes color-text-muted-on-dark. */
-  --fds-color-text-on-action: var(--fds-linen-50); /** Text on color-action and color-action-hover: linen, 7.50:1 and 9.41:1. On a dark surface, where the action turns linen, it becomes color-text-on-accent. */
-  --fds-color-text-on-accent: var(--fds-navy-900); /** Text on gold fills (color-accent) and on the linen and white action fills inside a dark surface (color-action-on-dark, color-action-hover-on-dark). Always navy, on every surface: linen on gold is 1.64:1. */
+  --fds-color-text-on-action: var(--fds-linen-50); /** Text on color-action and color-action-hover: linen, 7.50:1 and 9.41:1. On a dark surface, where the action turns linen, it becomes color-text-on-accent-on-dark. */
+  --fds-color-text-on-accent: var(--fds-linen-50); /** Text on color-accent: linen on cobalt, 7.50:1. On a dark surface, where the accent turns linen, it becomes color-text-on-accent-on-dark. */
+  --fds-color-text-on-accent-on-dark: var(--fds-navy-900); /** Value of color-text-on-accent inside a dark surface, and of color-text-on-action: navy on the linen and white fills (color-accent, color-action-on-dark, color-action-hover-on-dark), 10.02:1 and 11.27:1. Not referenced by components. */
   --fds-color-text-on-dark: var(--fds-linen-50); /** Value of color-text inside a dark surface. Not referenced by components. 7.50:1 on color-surface-dark. */
-  --fds-color-text-muted-on-dark: var(--fds-sand-400); /** Value of color-text-muted inside a dark surface. Not referenced by components. 4.68:1 on color-surface-dark. */
+  --fds-color-text-muted-on-dark: var(--fds-cobalt-100); /** Value of color-text-muted inside a dark surface. Not referenced by components. 6.06:1 on color-surface-dark, 4.76:1 at the peak of the secondary card sheen. */
   --fds-color-background: var(--fds-white); /** Page background: white, like the product screenshots. */
   --fds-color-surface: var(--fds-white); /** Cards and raised panels. */
   --fds-color-surface-subtle: var(--fds-linen-50); /** Linen. Alternate sections, e.g. the testimonials and the contact section. Text on it: color-text 10.02:1, color-text-muted 5.25:1. */
@@ -126,12 +125,12 @@
   --fds-color-focus-on-dark: var(--fds-linen-50); /** Value of color-focus inside a dark surface (decision 29). Not referenced by components. 7.50:1 on color-surface-dark. */
   --fds-color-action: var(--fds-cobalt-700); /** Primary button background: cobalt. On a dark surface it becomes color-action-on-dark (linen), so the button never disappears. */
   --fds-color-action-hover: var(--fds-cobalt-800); /** Primary button hover: dark cobalt. On a dark surface it becomes color-action-hover-on-dark. */
-  --fds-color-action-on-dark: var(--fds-linen-50); /** Value of color-action inside a dark surface: the linen button. Not referenced by components. Text on it: color-text-on-accent, 10.02:1. */
-  --fds-color-action-hover-on-dark: var(--fds-white); /** Value of color-action-hover inside a dark surface: the linen button turns white on hover. Not referenced by components. Text on it: color-text-on-accent, 11.27:1. */
+  --fds-color-action-on-dark: var(--fds-linen-50); /** Value of color-action inside a dark surface: the linen button. Not referenced by components. Text on it: color-text-on-accent-on-dark, 10.02:1. */
+  --fds-color-action-hover-on-dark: var(--fds-white); /** Value of color-action-hover inside a dark surface: the linen button turns white on hover. Not referenced by components. Text on it: color-text-on-accent-on-dark, 11.27:1. */
   --fds-color-secondary: var(--fds-cobalt-50); /** Secondary button fill: light cobalt. The same on every surface: it doesn't switch inside a dark surface, so its label stays navy. Border: color-border-highlight. */
   --fds-color-secondary-hover: var(--fds-cobalt-100); /** Secondary button fill on hover and while pressed. The same on every surface. */
   --fds-color-text-on-secondary: var(--fds-navy-900); /** Label of the secondary button, on color-secondary and color-secondary-hover. Always navy, on every surface: 9.64:1 and 8.09:1. */
-  --fds-color-accent: var(--fds-gold-500); /** Brand gold fill: accent button background, secondary-link underline. Text on it: color-text-on-accent. Not a text colour on light backgrounds. */
+  --fds-color-accent: var(--fds-cobalt-700); /** Accent fill: the card hover badge and the filled Tag, and the text and border of the accent Tag. Text on it: color-text-on-accent. On a dark surface it becomes color-action-on-dark (linen). */
   --fds-color-error: var(--fds-red-700); /** The only error colour: field errors, invalid underlines, error messages. 6.61:1 on background and surface, 5.88 on surface-subtle. Light surfaces only: 1.28:1 on color-surface-dark. */
   --fds-color-success: var(--fds-green-700); /** The only success colour. 7.06:1 on background and surface, 6.27 on surface-subtle. Light surfaces only: 1.20:1 on color-surface-dark. */
   --fds-font-family-display: var(--fds-font-typeface-syne);
@@ -158,7 +157,9 @@
   --fds-color-focus: var(--fds-color-focus-on-dark);
   --fds-color-action: var(--fds-color-action-on-dark);
   --fds-color-action-hover: var(--fds-color-action-hover-on-dark);
-  --fds-color-text-on-action: var(--fds-color-text-on-accent);
+  --fds-color-accent: var(--fds-color-action-on-dark);
+  --fds-color-text-on-action: var(--fds-color-text-on-accent-on-dark);
+  --fds-color-text-on-accent: var(--fds-color-text-on-accent-on-dark);
 }
 
 .fds-card:not(.fds-card--dark),
@@ -169,7 +170,9 @@
   --fds-color-border-rule: var(--fds-cobalt-700);
   --fds-color-action: var(--fds-cobalt-700);
   --fds-color-action-hover: var(--fds-cobalt-800);
+  --fds-color-accent: var(--fds-cobalt-700);
   --fds-color-text-on-action: var(--fds-linen-50);
+  --fds-color-text-on-accent: var(--fds-linen-50);
 }
 
 .fds-card:not(.fds-card--dark) > *,
@@ -185,7 +188,9 @@
   --fds-color-border-rule: var(--fds-color-border-rule-on-dark);
   --fds-color-action: var(--fds-color-action-on-dark);
   --fds-color-action-hover: var(--fds-color-action-hover-on-dark);
-  --fds-color-text-on-action: var(--fds-color-text-on-accent);
+  --fds-color-accent: var(--fds-color-action-on-dark);
+  --fds-color-text-on-action: var(--fds-color-text-on-accent-on-dark);
+  --fds-color-text-on-accent: var(--fds-color-text-on-accent-on-dark);
 }
 
 .fds-card--dark > *,
@@ -584,7 +589,7 @@ body { margin: 0; background: var(--fds-color-background); color: var(--fds-colo
 .frame { position: relative; max-width: calc(var(--fds-space-30) * 8); border: var(--fds-border-width-default) solid var(--fds-color-border); background: var(--fds-color-surface-subtle); }
 .frame.phone { width: calc(var(--fds-space-30) * 3 + var(--fds-space-10)); max-width: 100%; min-height: calc(var(--fds-space-30) * 3); }
 .frame .fds-nav { position: relative; }
-.frame.behind { background: linear-gradient(to right, var(--fds-color-surface-highlight), var(--fds-color-accent) 70%, var(--fds-color-surface-dark)); }
+.frame.behind { background: linear-gradient(to right, var(--fds-color-surface-highlight), var(--fds-color-action) 70%, var(--fds-color-surface-dark)); }
 </style>
 </head>
 <body id="top">
@@ -605,7 +610,7 @@ body { margin: 0; background: var(--fds-color-background); color: var(--fds-colo
       </div>
     </nav>
     </div>
-    <p class="note">On a dark surface: the roles switch by themselves: the current link and its underline turn gold</p>
+    <p class="note">On a dark surface: the roles switch by themselves: the current link and its underline turn linen</p>
     <div class="frame">
     <nav class="fds-nav fds-surface-dark" aria-label="Main">
       <a class="fds-nav__brand" href="#top">Brand name</a>

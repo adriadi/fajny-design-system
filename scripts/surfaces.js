@@ -12,7 +12,9 @@ export const DARK_SURFACE = {
   'color-focus': 'color-focus-on-dark',
   'color-action': 'color-action-on-dark',
   'color-action-hover': 'color-action-hover-on-dark',
-  'color-text-on-action': 'color-text-on-accent',
+  'color-accent': 'color-action-on-dark',
+  'color-text-on-action': 'color-text-on-accent-on-dark',
+  'color-text-on-accent': 'color-text-on-accent-on-dark',
 };
 
 // Elements that are a surface of their own (decisions 62, 76). The default card is always light, so inside
@@ -45,7 +47,8 @@ export const PAIRS = [
   ['color-text', [...ALL_LIGHT, ...DARK], 4.5],
   ['color-text-muted', [...ALL_LIGHT, ...DARK], 4.5],
   ['color-text-placeholder', LIGHT, 4.5],
-  // Gold text on the solid dark fill of the accent Tag (decision 70). Not a text colour on light surfaces.
+  // The accent Tag's text on its own dark fill (decision 70): linen inside a dark surface. On light surfaces
+  // the accent is a fill, checked below as the background of color-text-on-accent.
   ['color-accent', DARK, 4.5],
   ['color-error', LIGHT, 4.5],
   ['color-success', LIGHT, 4.5],
@@ -56,7 +59,9 @@ export const PAIRS = [
   ['color-focus', [...ALL_LIGHT, ...DARK], 3],
   // Text on fills, on light and dark surfaces alike.
   ['color-text-on-action', ['color-action', 'color-action-hover'], 4.5],
-  ['color-text-on-accent', ['color-accent', 'color-action-on-dark', 'color-action-hover-on-dark'], 4.5],
+  ['color-text-on-accent', ['color-accent'], 4.5],
+  // Inside a dark surface the accent and the action are the linen and white fills, and their text is navy.
+  ['color-text-on-accent-on-dark', ['color-action-on-dark', 'color-action-hover-on-dark'], 4.5],
   // The secondary button: the same on light and dark surfaces (SAME_ON_EVERY_SURFACE).
   ['color-text-on-secondary', ['color-secondary', 'color-secondary-hover'], 4.5],
 ];

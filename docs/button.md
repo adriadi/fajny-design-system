@@ -39,7 +39,7 @@ Every variant in every state, on a light and a dark surface.
 | --- | --- | --- |
 | Primary | cobalt, linen label (7.50:1); hover darker cobalt (9.41:1) | linen, navy label (10.02:1); hover white (11.27:1) |
 | Secondary | light cobalt, navy label (9.64:1); hover cobalt (8.09:1) | the same as on light |
-| Link | muted (5.91:1 on the page background); hover navy | light muted (4.68:1); hover linen |
+| Link | muted (5.91:1 on the page background); hover navy | light muted (6.06:1); hover linen |
 
 Colour changes take `duration-fast` with `easing-standard`. Nothing moves, so reduced motion needs no change.
 

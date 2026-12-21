@@ -23,7 +23,7 @@
     },
     "100": {
       "$value": "#CCDCF2",
-      "$description": "Secondary button hover."
+      "$description": "Secondary button hover; muted text on dark surfaces."
     },
     "50": {
       "$value": "#E6EEF9",
@@ -37,21 +37,10 @@
       "$description": "Quiet surfaces, and text and actions on dark surfaces."
     }
   },
-  "gold": {
-    "$type": "color",
-    "500": {
-      "$value": "#E8B84B",
-      "$description": "Brand gold. Fills and accents on light backgrounds; text only on navy."
-    }
-  },
   "sand": {
     "$type": "color",
     "300": {
       "$value": "#D9D1C5"
-    },
-    "400": {
-      "$value": "#C8C0B4",
-      "$description": "Muted text on dark surfaces."
     }
   },
   "stone": {
