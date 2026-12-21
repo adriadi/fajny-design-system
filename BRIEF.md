@@ -1,59 +1,31 @@
-# BRIEF B-055: Cobalt and linen palette
+# BRIEF B-056: Accent and muted text on dark, finishing the cobalt palette
 
-Adrianna chose a new palette for the portfolio and the system: white pages, navy text, cobalt for actions and dark blocks, linen for quiet surfaces. Gold goes. This brief changes the colour tokens only. Components keep using the same semantic roles.
+Adrianna answered the two open points from the B-055 report. Continue on `tokens/colors` (same branch, on top of `a14e53d`). **Don't merge.**
 
-Branch `tokens/colors` from `main` (decision 32: one branch per topic). **Don't merge.** Adrianna checks the design system page first.
+## 1. `color-accent` switches with the surface
+No new role. Same pattern as the other roles (decision 33): the dark surface redefines it.
 
-`DECISIONS.md` is hers. Don't edit it. In the report, write a ready-to-paste decision entry for her (what changed, why, rejected: navy + gold, sand + coral, walnut + linen + cobalt with walnut).
+| Role | Light surfaces | Inside `.fds-surface-dark` |
+| --- | --- | --- |
+| `color-accent` | cobalt.700 | linen.50 |
+| `color-text-on-accent` | linen.50 (7.50:1) | navy.900 (10.02:1) |
 
-## 1. New primitives
+Results to check:
+- card hover badge (`card.css:79`): cobalt circle, linen arrow on light; on a default card inside a dark surface the card itself is light, so it stays cobalt there too. Check it.
+- `fds-tag--filled`: cobalt pill, linen text on light; linen pill, navy text on dark.
+- `fds-tag--accent` on dark: linen text and border, 7.50:1.
+- `docs/navigation-preview.html`: replace the gold gradient stop with cobalt.700.
 
-| Token | Value |
-| --- | --- |
-| `cobalt.50` | `#E6EEF9` |
-| `cobalt.100` | `#CCDCF2` |
-| `cobalt.300` | `#7FA3D9` |
-| `cobalt.700` | `#0047AB` |
-| `cobalt.800` | `#003A8C` |
-| `linen.50` | `#FAF0E6` |
+Then remove `gold.500`. No gold left in tokens, components or docs (except the history in `DECISIONS.md`, which you don't touch).
 
-When section 2 is done, remove every primitive no semantic token uses any more (likely `navy.700`, `navy.300`, `navy.200`, `navy.100`, `navy.800`, `gold.500`, `gold.800`). List what you removed. `navy.900` stays: it is the text colour.
+## 2. `color-text-muted-on-dark`
+sand.400 → **cobalt.100 `#CCDCF2`**. 6.06:1 on cobalt.700, 4.76:1 at the peak of the secondary card sheen (10.5% white over cobalt). Update the numbers in `docs/card.md`. If `sand.400` is then unused, remove it.
 
-## 2. Semantic roles: new values
+The contrast check does not cover the sheen. Don't change the check. In the report, say whether a pair for it could be added and how; Adrianna decides.
 
-| Role | Was | Now | Check |
-| --- | --- | --- | --- |
-| `color-text` | navy.900 | **unchanged** | |
-| `color-action` | navy.900 | cobalt.700 | linen.50 on it 7.50:1 |
-| `color-action-hover` | navy.700 | cobalt.800 | linen.50 on it 9.41:1 |
-| `color-text-on-action` | sand.50 | linen.50 | |
-| `color-focus` | navy.900 | cobalt.700 | 8.44:1 on white, 7.50 on linen |
-| `color-border-rule` | navy.900 | cobalt.700 | |
-| `color-border-strong` | navy.900 | cobalt.700 | input underline when focused |
-| `color-border-highlight` | navy.300 | cobalt.300 | decorative, 2.21:1 on cobalt.50 |
-| `color-surface-highlight` | navy.100 | cobalt.50 | text 9.64:1, muted 5.05:1 |
-| `color-surface-subtle` | sand.100 | linen.50 | text 10.02:1, muted 5.25:1, input border 3.36:1 |
-| `color-secondary` | navy.100 | cobalt.50 | label navy 9.64:1 |
-| `color-secondary-hover` | navy.200 | cobalt.100 | label navy 8.09:1 |
-| `color-surface-dark` | navy.900 | cobalt.700 | |
-| `color-text-on-dark` | sand.50 | linen.50 | 7.50:1 on cobalt.700 |
-| `color-text-muted-on-dark` | sand.400 | **unchanged** | 4.68:1 on cobalt.700 |
-| `color-border-on-dark` | navy.800 | cobalt.800 | decorative |
-| `color-border-rule-on-dark` | gold.500 | linen.50 | |
-| `color-focus-on-dark` | gold.500 | linen.50 | 7.50:1 |
-| `color-action-on-dark` | gold.500 | linen.50 | navy text on it 10.02:1 |
-| `color-action-hover-on-dark` | sand.50 | white | navy text on it 11.3:1 |
-| `color-accent` | gold.500 | linen.50 | see note |
+## 3. Build and report
+- `npm run build` passes, number of pairs.
+- Screenshots: card (dark surface with secondary cards), tag (all variants, light and dark), the hover badge.
+- Update the ready-to-paste `DECISIONS.md` entry from B-055: accent switches cobalt/linen, gold removed, muted on dark is cobalt.100. Reasons from Adrianna: linen is invisible on white; sand muted text failed AA on the card sheen.
 
-Note on `color-accent`: today it is the gold fill (experience dots, pressed skill, accent button, secondary-link underline). Linen on a white page is invisible. Before you change it, list every place `color-accent` appears and on which surface. If it appears only inside dark surfaces, set it to linen.50. If it also appears on light surfaces, **stop at this role and write the list in the report**: it needs a decision from Adrianna (a new switching role is one option). Don't invent a role.
-
-Update every token description so it matches the new value and its contrast numbers. No references to this brief or to a chat (CLAUDE.md, "Writing in the repo").
-
-## 3. Build and checks
-
-1. `npm run build` passes. The contrast check stays as it is: if a pair fails, report it, don't change the check.
-2. Give the number of pairs checked (it was 43).
-3. Rebuild the component previews and the Figma colour page script output, if they build from tokens.
-4. Screenshots: design system colour page, button preview (primary, hover, on dark), highlight preview, card preview on a dark surface.
-
-Write `REPORT.md` on `handoff` with the result, the removed primitives, the `color-accent` list and the decision entry for `DECISIONS.md`.
+Write `REPORT.md` on `handoff`.
