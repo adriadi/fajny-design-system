@@ -6,7 +6,7 @@
 // Style (Default, Accent, Filled) × Muted (No, Yes), without a muted Filled tag: five variants. A
 // Show dot property turns the status dot on, and Label is the text. The Default tag has no fill and
 // no colour mode of its own, so it follows the frame it is placed in: navy text on a light surface, light
-// text on a dark one. The Accent tag is gold text and a gold border on a solid color/surface-dark fill,
+// text on a dark one. The Accent tag is linen text and a linen border on a solid color/surface-dark fill,
 // in the Dark surface mode. The Filled tag is a color/accent fill with color/text-on-accent. Muted uses
 // color/text-muted and the plain border. A tag over a photo is a Default tag set to the Dark surface
 // mode with a color/surface-dark fill, as .fds-surface-dark does in code.
@@ -149,7 +149,7 @@ if (!set) {
   for (const comp of fresh) set.appendChild(comp);
 }
 ids.created = fresh.map((c) => c.id);
-set.description = 'A static label in a pill, in one size: never clickable, so it has no hover, focus or pressed state. Default (follows the surface), Accent (gold on a solid dark fill, dark surfaces only), Filled (gold fill) and Muted (pushed back by colour, not opacity). Show dot adds a status dot, for light surfaces. Decisions 69, 70. Bound to the color, spacing, radius and border-width variables and the small text style. Same as components/tag.css.';
+set.description = 'A static label in a pill, in one size: never clickable, so it has no hover, focus or pressed state. Default (follows the surface), Accent (linen on a solid dark fill, dark surfaces only), Filled (accent fill) and Muted (pushed back by colour, not opacity). Show dot adds a status dot, for light surfaces. Decisions 69, 70. Bound to the color, spacing, radius and border-width variables and the small text style. Same as components/tag.css.';
 
 // Text and boolean properties: found by name, created once, then every variant's layers point to them.
 const propKey = (name, type, val) => Object.keys(set.componentPropertyDefinitions).find((k) => k.split('#')[0] === name)

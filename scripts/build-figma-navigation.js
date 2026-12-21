@@ -6,7 +6,7 @@
 // collapsed is 390px; the open menu is the drawer under the bar. The bar has a solid color/background fill,
 // a border-width/default line under it in color/border and a space/16 height. The current link has a
 // border-width/default underline in color/border-rule, and its text takes the same role (decision 73): navy
-// on a light surface, gold in the Dark surface mode. A dark navigation is an instance set to the Dark surface
+// on a light surface, linen in the Dark surface mode. A dark navigation is an instance set to the Dark surface
 // mode with a color/surface-dark fill, as .fds-surface-dark does in code.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { DOC_RUNTIME } from './figma-doc-layout.js';
@@ -202,7 +202,7 @@ if (!set) {
   for (const comp of fresh) set.appendChild(comp);
 }
 ids.created = fresh.map((c) => c.id);
-set.description = 'The bar at the top of a page: full (brand, links, a call to action that is a Button) or minimal (a brand name and a back link). When the links do not fit they sit in a drawer behind a menu button: Layout=Collapsed, Menu=Closed or Open. The current page has a 1.5px color-border-rule underline (navy; gold on a dark surface) and aria-current="page" in code. Decisions 72, 73. Bound to the color, spacing and border-width variables, the shadow-md effect style and the label text style. Same as components/navigation.css.';
+set.description = 'The bar at the top of a page: full (brand, links, a call to action that is a Button) or minimal (a brand name and a back link). When the links do not fit they sit in a drawer behind a menu button: Layout=Collapsed, Menu=Closed or Open. The current page has a 1.5px color-border-rule underline (navy; linen on a dark surface) and aria-current="page" in code. Decisions 72, 73. Bound to the color, spacing and border-width variables, the shadow-md effect style and the label text style. Same as components/navigation.css.';
 
 // A text property for the brand name, found by name, created once, then every variant's layer points to it.
 const brandKey = Object.keys(set.componentPropertyDefinitions).find((k) => k.split('#')[0] === S.props.brand)
@@ -287,7 +287,7 @@ const dark = docFrame('Dark surface', 'VERTICAL', { itemSpacing: 24, paddingTop:
 variantsSection.appendChild(dark);
 docSurface(dark, 'Dark surface');
 dark.appendChild(await docText('Dark surface', 'small', 'color/text-muted'));
-await note(dark, 'Full and minimal on a dark surface: the roles switch, the call to action turns gold, the current link and its underline turn gold');
+await note(dark, 'Full and minimal on a dark surface: the roles switch, the call to action turns linen, the current link and its underline turn linen');
 const [cc, cid] = docModeOf('color', S.darkMode);
 for (const v of [PLAN.variants[0], PLAN.variants[3]]) {
   const inst = instance(v);

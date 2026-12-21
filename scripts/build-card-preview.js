@@ -99,7 +99,7 @@ const panel = ([name, cls]) => {
     <div class="grid">
       ${CARDS.map((c) => cardHtml(c, false)).join('\n      ')}
     </div>
-    <p class="note">Linked card states, shown at rest: hover, focus, then the same with an image (the gold badge shows)</p>
+    <p class="note">Linked card states, shown at rest: hover, focus, then the same with an image (the badge shows)</p>
     <div class="grid">
       ${cardHtml(CARDS[0], false, 'hover')}
       ${cardHtml(CARDS[0], false, 'focus')}

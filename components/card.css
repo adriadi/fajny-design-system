@@ -62,7 +62,7 @@
   position: relative;
 }
 
-/* The hover badge (decision 65): a gold circle with an arrow at the bottom right of the image,
+/* The hover badge (decision 65): an accent circle with an arrow at the bottom right of the image,
    half on the image, half on the body. Decorative (aria-hidden); only on a linked card with an
    image, and only shown on hover and focus. */
 .fds-card__badge {

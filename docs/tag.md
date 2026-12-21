@@ -18,9 +18,9 @@ Four looks of one size, shown on the page background, on a subtle surface, insid
 | Variant | Class | Use it for |
 | --- | --- | --- |
 | Default | `fds-tag` | Most tags: topics, roles, years, statuses. An outlined pill that follows the surface it's on: navy text on a light surface, light text on a dark one. |
-| Accent | `fds-tag fds-tag--accent` | The one thing to notice in a row of tags on a dark surface, such as a core skill: gold text and a gold border on a solid dark fill. Dark surfaces only. |
-| Filled | `fds-tag fds-tag--filled` | A tag that is selected or current: a gold pill with navy text, on any surface. |
-| Muted | `fds-tag fds-tag--muted` | A tag that's pushed back, such as a skill that doesn't match the current choice: muted text and the plain border. Add it to the Default or the Accent tag, never to a Filled one: muted text on gold doesn't pass. |
+| Accent | `fds-tag fds-tag--accent` | The one thing to notice in a row of tags on a dark surface, such as a core skill: linen text and a linen border on a solid dark fill. Dark surfaces only. |
+| Filled | `fds-tag fds-tag--filled` | A tag that is selected or current: a cobalt pill with linen text on a light surface, a linen pill with navy text inside a dark surface. |
+| Muted | `fds-tag fds-tag--muted` | A tag that's pushed back, such as a skill that doesn't match the current choice: muted text and the plain border. Add it to the Default or the Accent tag, never to a Filled one: muted text on the accent fill doesn't pass. |
 | On a photo | `fds-tag fds-surface-dark` | A tag over a picture: it becomes a solid dark pill with light text, so the text stays readable on any photo. |
 
 Choose a variant on purpose; nothing switches a tag to another variant by itself. The tag's size is set once and doesn't change.
@@ -37,17 +37,18 @@ Every pair passes WCAG AA at the tag's size (11px at 390px, 12px at 1280px, uppe
 | --- | --- | --- |
 | Default, on `color-background` | `color-text` | 11.27:1 |
 | Default, on `color-surface` | `color-text` | 11.27:1 |
-| Default, on `color-surface-subtle` | `color-text` | 9.24:1 |
-| Default, inside a dark surface | `color-text` (light) | 10.01:1 |
-| Accent, on its own `color-surface-dark` fill | `color-accent` | 6.11:1 |
-| Filled, on `color-accent` | `color-text-on-accent` | 6.11:1 |
+| Default, on `color-surface-subtle` | `color-text` | 10.02:1 |
+| Default, inside a dark surface | `color-text` (light) | 7.50:1 |
+| Accent, on its own `color-surface-dark` fill | `color-accent` (linen) | 7.50:1 |
+| Filled, on a light surface | `color-text-on-accent` on `color-accent` (cobalt) | 7.50:1 |
+| Filled, inside a dark surface | `color-text-on-accent` (navy) on `color-accent` (linen) | 10.02:1 |
 | Muted, on `color-background` | `color-text-muted` | 5.91:1 |
 | Muted, on `color-surface` | `color-text-muted` | 5.91:1 |
-| Muted, on `color-surface-subtle` | `color-text-muted` | 4.85:1 |
-| Muted, inside a dark surface, and the dimmed Accent | `color-text-muted` (light) | 6.25:1 |
+| Muted, on `color-surface-subtle` | `color-text-muted` | 5.25:1 |
+| Muted, inside a dark surface, and the dimmed Accent | `color-text-muted` (light) | 6.06:1 |
 | Status dot, on `color-surface` | `color-success` (3:1 needed) | 7.06:1 |
 
-The border is decorative (a tag is read by its text), so it has no contrast minimum. Gold text is allowed only on the Accent tag's own dark fill: `color-accent` isn't a text colour anywhere else.
+The border is decorative (a tag is read by its text), so it has no contrast minimum. `color-accent` is a text colour only on the Accent tag's own dark fill, where it is linen.
 
 ## Type and size
 

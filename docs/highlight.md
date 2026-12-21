@@ -66,12 +66,12 @@ Every pair passes WCAG AA.
 
 | Variant | Text | Contrast |
 | --- | --- | --- |
-| Light | quote and icon, `color-text` on `color-surface-highlight` | 9.32:1 |
-| Light | source, `color-text-muted` on `color-surface-highlight` | 4.89:1 |
-| Dark | label and title, `color-text` (light) on `color-surface-dark` | 10.01:1 |
-| Dark | text, `color-text-muted` (light) on `color-surface-dark` | 6.25:1 |
+| Light | quote and icon, `color-text` on `color-surface-highlight` | 9.64:1 |
+| Light | source, `color-text-muted` on `color-surface-highlight` | 5.05:1 |
+| Dark | label and title, `color-text` (light) on `color-surface-dark` | 7.50:1 |
+| Dark | text, `color-text-muted` (light) on `color-surface-dark` | 6.06:1 |
 
-The light variant's rule is decorative: 2.06:1 against its fill (decision 31). The fill and the italic type already set the quote apart; the rule carries no meaning of its own.
+The light variant's rule is decorative: 2.21:1 against its fill (decision 31). The fill and the italic type already set the quote apart; the rule carries no meaning of its own.
 
 ## Do and don't
 

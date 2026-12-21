@@ -6,9 +6,9 @@
  * A static label in a pill. It is never clickable, so it has no hover, no focus and no pressed state: a
  * control that filters or acts is a button, not a tag. One size for every tag.
  *
- * Variants: the default is an outlined pill that follows the surface around it. fds-tag--accent is gold
- * text and a gold border on a solid dark fill, for a dark surface only. fds-tag--filled is a gold pill with
- * navy text, on any surface. fds-tag--muted lowers a tag to the muted text role and the plain border
+ * Variants: the default is an outlined pill that follows the surface around it. fds-tag--accent is accent
+ * text and an accent border on a solid dark fill, for a dark surface only. fds-tag--filled is a cobalt pill with
+ * linen text on a light surface, a linen pill with navy text inside a dark one. fds-tag--muted lowers a tag to the muted text role and the plain border
  * (the "not selected" look), after any other variant. A tag over a photo is a tag that is itself a dark
  * surface: add .fds-surface-dark to it, and it takes a solid dark fill with the dark roles.
  * fds-tag__dot is the status dot, for a tag on a light surface.
@@ -40,7 +40,7 @@
   background-color: var(--fds-color-success);
 }
 
-/* Dark surface only. The fill is solid, so the gold text keeps its contrast whatever sits behind the tag. */
+/* Dark surface only. The fill is solid, so the accent text keeps its contrast whatever sits behind the tag. */
 .fds-tag--accent {
   border-color: var(--fds-color-accent);
   background-color: var(--fds-color-surface-dark);

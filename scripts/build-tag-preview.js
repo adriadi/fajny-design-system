@@ -11,7 +11,7 @@ const tag = readFileSync('components/tag.css', 'utf8');
 const PICTURE = 'data:image/svg+xml,' + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000"><rect width="1600" height="1000" fill="#B3C8E6"/>'
   + '<rect x="420" y="180" width="760" height="520" rx="24" fill="#FFFFFF"/><rect x="480" y="250" width="320" height="28" rx="14" fill="#E4EAF4"/>'
-  + '<rect x="480" y="420" width="640" height="220" rx="16" fill="#F5F1EB"/><circle cx="1240" cy="760" r="120" fill="#E8B84B"/></svg>');
+  + '<rect x="480" y="420" width="640" height="220" rx="16" fill="#F5F1EB"/><circle cx="1240" cy="760" r="120" fill="#0047AB"/></svg>');
 
 const t = (label, cls = '', dot = false) =>
   `<span class="fds-tag${cls ? ' ' + cls : ''}">${dot ? '<span class="fds-tag__dot" aria-hidden="true"></span>' : ''}${label}</span>`;

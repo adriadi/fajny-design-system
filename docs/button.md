@@ -13,7 +13,7 @@ A control that takes the user somewhere or does something. Three variants, one n
 Navigation size: add `fds-button--nav` to a primary button in the top navigation ("Contact"). It's 32px high to the eye and 48px to the pointer.
 
 On a dark surface (inside `.fds-surface-dark`) nothing changes in the HTML:
-- **Primary** turns gold with a navy label.
+- **Primary** turns linen with a navy label.
 - **Link** turns light.
 - **Secondary** looks the same on every surface: light blue fill, navy label.
 
@@ -37,15 +37,15 @@ Every variant in every state, on a light and a dark surface.
 
 | Variant | Light surface | Dark surface |
 | --- | --- | --- |
-| Primary | navy, cream label (10.01:1); hover lighter navy (7.36:1) | gold, navy label (6.11:1); hover cream (10.01:1) |
-| Secondary | light blue, navy label (9.32:1); hover blue (6.61:1) | the same as on light |
-| Link | muted (5.91:1 on the page background); hover navy | light muted (6.25:1); hover cream |
+| Primary | cobalt, linen label (7.50:1); hover darker cobalt (9.41:1) | linen, navy label (10.02:1); hover white (11.27:1) |
+| Secondary | light cobalt, navy label (9.64:1); hover cobalt (8.09:1) | the same as on light |
+| Link | muted (5.91:1 on the page background); hover navy | light muted (6.06:1); hover linen |
 
 Colour changes take `duration-fast` with `easing-standard`. Nothing moves, so reduced motion needs no change.
 
 ## Accessibility
 
-- **Focus:** every variant shows the system's focus ring on keyboard focus. On a dark surface it turns gold by itself. Don't remove the outline.
+- **Focus:** every variant shows the system's focus ring on keyboard focus. On a dark surface it turns linen by itself. Don't remove the outline.
 - **Size:** main buttons are 48px high. The navigation button is 32px high and its clickable area is extended to 48px by a transparent `::after` (WCAG 2.5.5). Links are at least 24px high (WCAG 2.5.8).
 - **Disabled:** use `aria-disabled="true"`, not the `disabled` attribute. The button stays focusable, so a screen reader can reach it, and the reason next to it can be read. Your script must ignore activation while it's set. Don't disable links: remove them or explain why the destination isn't available.
 - **Loading:** replace the label with a progress text, set `aria-disabled="true"` and `data-loading`, and put the same text in a `role="status"` region next to the button, so it's announced. No spinner: it would be a looping animation (decision 42). When it's done, restore the label, remove both attributes, and announce the result in the same region.
@@ -58,7 +58,7 @@ Colour changes take `duration-fast` with `easing-standard`. Nothing moves, so re
 - **Don't** make square or partly rounded buttons: every button is a pill (decision 39).
 - **Don't** add shadows, lifts or other movement on hover.
 - **Don't** set a colour, size or font on a button by hand. If a button needs something the variants don't give, the system is missing a role: ask for it.
-- **Don't** put a secondary button's label in `color-text`: on a dark surface it would turn cream on the light fill (1.07:1).
+- **Don't** put a secondary button's label in `color-text`: on a dark surface it would turn linen on the light fill (1.04:1).
 
 ## Copy-paste HTML
 

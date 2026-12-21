@@ -14,7 +14,7 @@
 //
 // The card frame carries its own colour mode (Light surface for the default card, Dark surface for
 // the dark one), so it looks the same wherever it's placed. The focus ring sits outside that frame,
-// in the variant, so it takes the colour mode of the frame the card is placed in: gold on a dark
+// in the variant, so it takes the colour mode of the frame the card is placed in: linen on a dark
 // surface, as in code. The lift is space-1 of padding that moves from the top to the bottom.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { DOC_RUNTIME } from './figma-doc-layout.js';
@@ -183,7 +183,7 @@ async function fill(comp, v) {
     footer.appendChild(more);
   }
 
-  // The hover badge (decision 65): a gold circle with an arrow, half on the image and half on the body,
+  // The hover badge (decision 65): an accent circle with an arrow, half on the image and half on the body,
   // on a linked card with an image, while it is hovered, focused or pressed.
   if (v.image === 'Yes' && v.link === 'Yes' && v.state !== 'Default') {
     const picture = card.findChild((n) => n.name === 'image');
@@ -240,7 +240,7 @@ if (!set) {
   for (const comp of fresh) set.appendChild(comp);
 }
 ids.created = fresh.map((c) => c.id);
-set.description = 'Text only or with an Image on top; default (always white) or secondary (a diagonal sheen of light for dark surfaces); linked (one link, lifts by space-1 with its shadow on hover, and a gold badge on an image card) or not (no hover). Decisions 62, 65, 66, 68. Bound to the color, spacing, radius, focus and border-width variables, the shadow effect styles and the text styles. Same as components/card.css.';
+set.description = 'Text only or with an Image on top; default (always white) or secondary (a diagonal sheen of light for dark surfaces); linked (one link, lifts by space-1 with its shadow on hover, and a badge on an image card) or not (no hover). Decisions 62, 65, 66, 68. Bound to the color, spacing, radius, focus and border-width variables, the shadow effect styles and the text styles. Same as components/card.css.';
 
 // Text and boolean properties: found by name, created once, then every variant's layers point to them.
 const propKey = (name, type, val) => Object.keys(set.componentPropertyDefinitions).find((k) => k.split('#')[0] === name)
@@ -370,7 +370,7 @@ for (const [name, mode, fillRole] of PLAN.surfaces) {
   frame.appendChild(await docText(name, 'small', 'color/text-muted'));
   const rows = [
     ['Default card: linked, linked with an image, not linked, not linked with an image', 'Default', null, shown.map(([i, l]) => [i, l, 'Default'])],
-    ['Linked card, hovered and focused (the gold badge shows on an image card)', 'Default', null, linkedStates.map(([i, st]) => [i, 'Yes', st])],
+    ['Linked card, hovered and focused (the badge shows on an image card)', 'Default', null, linkedStates.map(([i, st]) => [i, 'Yes', st])],
   ];
   if (mode === 'Dark surface') {
     rows.push(['Secondary card: a diagonal sheen of light over the surface', 'Dark', null, shown.map(([i, l]) => [i, l, 'Default'])]);

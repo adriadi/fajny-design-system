@@ -17,7 +17,7 @@
  *
  * Variants: the full navigation, and fds-nav--minimal (a brand name and a back link, no menu; for the
  * case-study bar). The current page is the link with aria-current="page": it gets a 1.5px color-border-rule
- * underline and its text takes the same role: navy on a light surface, gold on a dark one (the role switches
+ * underline and its text takes the same role: navy on a light surface, linen on a dark one (the role switches
  * by itself inside .fds-surface-dark). The bar is sticky and has a solid fill (color-background, or
  * color-surface-dark with .fds-surface-dark on it); once the page has scrolled it turns see-through and
  * blurred on a light surface (fds-nav--scrolled), and the open drawer dims the page with a scrim.
