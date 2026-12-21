@@ -10,7 +10,7 @@ const PLAN = {
     {
       "name": "color/text",
       "light": "navy/900",
-      "dark": "sand/50",
+      "dark": "linen/50",
       "scopes": [
         "TEXT_FILL"
       ],
@@ -36,12 +36,12 @@ const PLAN = {
     },
     {
       "name": "color/text-on-action",
-      "light": "sand/50",
+      "light": "linen/50",
       "dark": "navy/900",
       "scopes": [
         "TEXT_FILL"
       ],
-      "description": "Text on color-action and color-action-hover. On a dark surface, where the action turns gold, it becomes color-text-on-accent."
+      "description": "Text on color-action and color-action-hover: linen, 7.50:1 and 9.41:1. On a dark surface, where the action turns linen, it becomes color-text-on-accent."
     },
     {
       "name": "color/text-on-accent",
@@ -50,7 +50,7 @@ const PLAN = {
       "scopes": [
         "TEXT_FILL"
       ],
-      "description": "Text on gold fills (color-accent, color-action-on-dark). Always navy, on every surface: sand on gold is 1.6:1."
+      "description": "Text on gold fills (color-accent) and on the linen and white action fills inside a dark surface (color-action-on-dark, color-action-hover-on-dark). Always navy, on every surface: linen on gold is 1.64:1."
     },
     {
       "name": "color/background",
@@ -74,38 +74,38 @@ const PLAN = {
     },
     {
       "name": "color/surface-subtle",
-      "light": "sand/100",
-      "dark": "sand/100",
+      "light": "linen/50",
+      "dark": "linen/50",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Alternate sections, e.g. the contact section."
+      "description": "Linen. Alternate sections, e.g. the testimonials and the contact section. Text on it: color-text 10.02:1, color-text-muted 5.25:1."
     },
     {
       "name": "color/surface-highlight",
-      "light": "navy/100",
-      "dark": "navy/100",
+      "light": "cobalt/50",
+      "dark": "cobalt/50",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Background of the light Highlight (pull quotes, insight callouts). Also marks a highlighted area, e.g. a chart quadrant. Text on it: color-text 9.32:1, color-text-muted 4.89:1."
+      "description": "Background of the light Highlight (pull quotes, insight callouts): light cobalt. Also marks a highlighted area, e.g. a chart quadrant. Text on it: color-text 9.64:1, color-text-muted 5.05:1."
     },
     {
       "name": "color/surface-dark",
-      "light": "navy/900",
-      "dark": "navy/900",
+      "light": "cobalt/700",
+      "dark": "cobalt/700",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Every dark background: dark sections, the footer and the dark Highlight block (decision 30). Apply it with the .fds-surface-dark class, which also switches the text, decorative border, rule, focus and action roles inside it."
+      "description": "Every dark background: dark sections, the footer and the dark Highlight block (decision 30). Cobalt. Apply it with the .fds-surface-dark class, which also switches the text, decorative border, rule, focus and action roles inside it."
     },
     {
       "name": "color/border",
       "light": "sand/300",
-      "dark": "navy/800",
+      "dark": "cobalt/800",
       "scopes": [
         "STROKE_COLOR"
       ],
@@ -118,78 +118,78 @@ const PLAN = {
       "scopes": [
         "STROKE_COLOR"
       ],
-      "description": "Resting input underlines. 3.78:1 on background and surface, 3.10 on surface-subtle (WCAG 1.4.11 needs 3:1). Inputs appear only on light surfaces. Light surfaces only."
+      "description": "Resting input underlines. 3.78:1 on background and surface, 3.36 on surface-subtle (WCAG 1.4.11 needs 3:1). Inputs appear only on light surfaces. Light surfaces only."
     },
     {
       "name": "color/border-strong",
-      "light": "navy/900",
-      "dark": "navy/900",
+      "light": "cobalt/700",
+      "dark": "cobalt/700",
       "scopes": [
         "STROKE_COLOR"
       ],
-      "description": "Focused or active input underline. A state, not decoration: use color-border-rule for decorative lines. Forms appear only on light surfaces. Light surfaces only."
+      "description": "Focused or active input underline: cobalt, 8.44:1 on background. A state, not decoration: use color-border-rule for decorative lines. Forms appear only on light surfaces. Light surfaces only."
     },
     {
       "name": "color/border-rule",
-      "light": "navy/900",
-      "dark": "gold/500",
+      "light": "cobalt/700",
+      "dark": "linen/50",
       "scopes": [
         "STROKE_COLOR"
       ],
-      "description": "Decorative strong lines: eyebrow rules, card top rules, the reading progress bar. Same value as color-border-strong, different role. On a dark surface it becomes color-border-rule-on-dark."
+      "description": "Decorative strong lines: eyebrow rules, card top rules, the reading progress bar. Cobalt. Same value as color-border-strong, different role. On a dark surface it becomes color-border-rule-on-dark."
     },
     {
       "name": "color/border-highlight",
-      "light": "navy/300",
-      "dark": "navy/300",
+      "light": "cobalt/300",
+      "dark": "cobalt/300",
       "scopes": [
         "STROKE_COLOR"
       ],
-      "description": "The light Highlight’s left rule, and the border of the secondary button (border-width.default). Decorative (decision 31): 2.06:1 on color-surface-highlight; the button’s label carries its meaning."
+      "description": "The light Highlight’s left rule, and the border of the secondary button (border-width.default). Decorative (decision 31): 2.21:1 on color-surface-highlight; the button’s label carries its meaning."
     },
     {
       "name": "color/focus",
-      "light": "navy/900",
-      "dark": "gold/500",
+      "light": "cobalt/700",
+      "dark": "linen/50",
       "scopes": [
         "STROKE_COLOR"
       ],
-      "description": "Keyboard focus ring. On a dark surface it becomes color-focus-on-dark."
+      "description": "Keyboard focus ring: cobalt. 8.44:1 on background, 7.50 on surface-subtle, 7.22 on surface-highlight. On a dark surface it becomes color-focus-on-dark."
     },
     {
       "name": "color/action",
-      "light": "navy/900",
-      "dark": "gold/500",
+      "light": "cobalt/700",
+      "dark": "linen/50",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Primary button background. On a dark surface it becomes color-action-on-dark (gold), so the button never disappears."
+      "description": "Primary button background: cobalt. On a dark surface it becomes color-action-on-dark (linen), so the button never disappears."
     },
     {
       "name": "color/action-hover",
-      "light": "navy/700",
-      "dark": "sand/50",
+      "light": "cobalt/800",
+      "dark": "white",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Primary button hover. On a dark surface it becomes color-action-hover-on-dark."
+      "description": "Primary button hover: dark cobalt. On a dark surface it becomes color-action-hover-on-dark."
     },
     {
       "name": "color/secondary",
-      "light": "navy/100",
-      "dark": "navy/100",
+      "light": "cobalt/50",
+      "dark": "cobalt/50",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
       ],
-      "description": "Secondary button fill. The same on every surface: it doesn’t switch inside a dark surface, so its label stays navy. Border: color-border-highlight."
+      "description": "Secondary button fill: light cobalt. The same on every surface: it doesn’t switch inside a dark surface, so its label stays navy. Border: color-border-highlight."
     },
     {
       "name": "color/secondary-hover",
-      "light": "navy/200",
-      "dark": "navy/200",
+      "light": "cobalt/100",
+      "dark": "cobalt/100",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL"
@@ -203,7 +203,7 @@ const PLAN = {
       "scopes": [
         "TEXT_FILL"
       ],
-      "description": "Label of the secondary button, on color-secondary and color-secondary-hover. Always navy, on every surface: 9.32:1 and 6.61:1."
+      "description": "Label of the secondary button, on color-secondary and color-secondary-hover. Always navy, on every surface: 9.64:1 and 8.09:1."
     },
     {
       "name": "color/accent",
@@ -223,7 +223,7 @@ const PLAN = {
         "TEXT_FILL",
         "STROKE_COLOR"
       ],
-      "description": "The only error colour: field errors, invalid underlines, error messages. 6.61:1 on background and surface, 5.42 on surface-subtle. Light surfaces only: 1.70:1 on color-surface-dark."
+      "description": "The only error colour: field errors, invalid underlines, error messages. 6.61:1 on background and surface, 5.88 on surface-subtle. Light surfaces only: 1.28:1 on color-surface-dark."
     },
     {
       "name": "color/success",
@@ -233,7 +233,7 @@ const PLAN = {
         "TEXT_FILL",
         "STROKE_COLOR"
       ],
-      "description": "The only success colour. 7.06:1 on background and surface, 5.79 on surface-subtle. Light surfaces only: 1.60:1 on color-surface-dark."
+      "description": "The only success colour. 7.06:1 on background and surface, 6.27 on surface-subtle. Light surfaces only: 1.20:1 on color-surface-dark."
     }
   ],
   "page": {
@@ -299,54 +299,44 @@ const PLAN = {
     "paletteSubtitle": "Raw palette. Components and agents never use these directly: use the semantic color-* tokens.",
     "palette": [
       {
-        "name": "navy/100",
-        "hex": "#E4EAF4",
-        "description": "Pull-quote background."
-      },
-      {
-        "name": "navy/200",
-        "hex": "#B3C8E6",
-        "description": "Secondary button hover."
-      },
-      {
-        "name": "navy/300",
-        "hex": "#7FA8D4",
-        "description": "Light Highlight rule; the secondary button border."
-      },
-      {
-        "name": "navy/700",
-        "hex": "#254D8F",
-        "description": "Hover on navy fills."
-      },
-      {
-        "name": "navy/800",
-        "hex": "#324E7A",
-        "description": "Decorative dividers on dark surfaces (white at 10% on navy-900, flattened)."
-      },
-      {
         "name": "navy/900",
         "hex": "#1B3A6B",
         "description": "Brand navy. The one text colour (decision 20)."
       },
       {
+        "name": "cobalt/50",
+        "hex": "#E6EEF9",
+        "description": "Secondary button fill; the light Highlight background."
+      },
+      {
+        "name": "cobalt/100",
+        "hex": "#CCDCF2",
+        "description": "Secondary button hover."
+      },
+      {
+        "name": "cobalt/300",
+        "hex": "#7FA3D9",
+        "description": "The light Highlight rule; the secondary button border."
+      },
+      {
+        "name": "cobalt/700",
+        "hex": "#0047AB",
+        "description": "Brand cobalt. Actions, focus, decorative rules and every dark surface."
+      },
+      {
+        "name": "cobalt/800",
+        "hex": "#003A8C",
+        "description": "Hover on cobalt fills; decorative dividers on dark surfaces."
+      },
+      {
+        "name": "linen/50",
+        "hex": "#FAF0E6",
+        "description": "Quiet surfaces, and text and actions on dark surfaces."
+      },
+      {
         "name": "gold/500",
         "hex": "#E8B84B",
         "description": "Brand gold. Fills and accents on light backgrounds; text only on navy."
-      },
-      {
-        "name": "gold/800",
-        "hex": "#9A7420",
-        "description": "Italic headings on light backgrounds (decision 18)."
-      },
-      {
-        "name": "sand/50",
-        "hex": "#F5F1EB",
-        "description": "Text on dark surfaces and on the navy action fill."
-      },
-      {
-        "name": "sand/100",
-        "hex": "#EDE8E0",
-        "description": ""
       },
       {
         "name": "sand/300",

@@ -37,14 +37,14 @@ Every pair passes WCAG AA at the tag's size (11px at 390px, 12px at 1280px, uppe
 | --- | --- | --- |
 | Default, on `color-background` | `color-text` | 11.27:1 |
 | Default, on `color-surface` | `color-text` | 11.27:1 |
-| Default, on `color-surface-subtle` | `color-text` | 9.24:1 |
-| Default, inside a dark surface | `color-text` (light) | 10.01:1 |
-| Accent, on its own `color-surface-dark` fill | `color-accent` | 6.11:1 |
+| Default, on `color-surface-subtle` | `color-text` | 10.02:1 |
+| Default, inside a dark surface | `color-text` (light) | 7.50:1 |
+| Accent, on its own `color-surface-dark` fill | `color-accent` | 4.58:1 |
 | Filled, on `color-accent` | `color-text-on-accent` | 6.11:1 |
 | Muted, on `color-background` | `color-text-muted` | 5.91:1 |
 | Muted, on `color-surface` | `color-text-muted` | 5.91:1 |
-| Muted, on `color-surface-subtle` | `color-text-muted` | 4.85:1 |
-| Muted, inside a dark surface, and the dimmed Accent | `color-text-muted` (light) | 6.25:1 |
+| Muted, on `color-surface-subtle` | `color-text-muted` | 5.25:1 |
+| Muted, inside a dark surface, and the dimmed Accent | `color-text-muted` (light) | 4.68:1 |
 | Status dot, on `color-surface` | `color-success` (3:1 needed) | 7.06:1 |
 
 The border is decorative (a tag is read by its text), so it has no contrast minimum. Gold text is allowed only on the Accent tag's own dark fill: `color-accent` isn't a text colour anywhere else.

@@ -1,10 +1,23 @@
 {
   "primitives": {
     "navy": {
-      "100": {
-        "$value": "#E4EAF4",
+      "900": {
+        "$value": "#1B3A6B",
         "$type": "color",
-        "$description": "Pull-quote background.",
+        "$description": "Brand navy. The one text colour (decision 20).",
+        "$extensions": {
+          "com.figma.scopes": [
+            "NONE"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "cobalt": {
+      "50": {
+        "$value": "#E6EEF9",
+        "$type": "color",
+        "$description": "Secondary button fill; the light Highlight background.",
         "$extensions": {
           "com.figma.scopes": [
             "NONE"
@@ -12,8 +25,8 @@
           "com.figma.hiddenFromPublishing": true
         }
       },
-      "200": {
-        "$value": "#B3C8E6",
+      "100": {
+        "$value": "#CCDCF2",
         "$type": "color",
         "$description": "Secondary button hover.",
         "$extensions": {
@@ -24,9 +37,9 @@
         }
       },
       "300": {
-        "$value": "#7FA8D4",
+        "$value": "#7FA3D9",
         "$type": "color",
-        "$description": "Light Highlight rule; the secondary button border.",
+        "$description": "The light Highlight rule; the secondary button border.",
         "$extensions": {
           "com.figma.scopes": [
             "NONE"
@@ -35,9 +48,9 @@
         }
       },
       "700": {
-        "$value": "#254D8F",
+        "$value": "#0047AB",
         "$type": "color",
-        "$description": "Hover on navy fills.",
+        "$description": "Brand cobalt. Actions, focus, decorative rules and every dark surface.",
         "$extensions": {
           "com.figma.scopes": [
             "NONE"
@@ -46,20 +59,22 @@
         }
       },
       "800": {
-        "$value": "#324E7A",
+        "$value": "#003A8C",
         "$type": "color",
-        "$description": "Decorative dividers on dark surfaces (white at 10% on navy-900, flattened).",
+        "$description": "Hover on cobalt fills; decorative dividers on dark surfaces.",
         "$extensions": {
           "com.figma.scopes": [
             "NONE"
           ],
           "com.figma.hiddenFromPublishing": true
         }
-      },
-      "900": {
-        "$value": "#1B3A6B",
+      }
+    },
+    "linen": {
+      "50": {
+        "$value": "#FAF0E6",
         "$type": "color",
-        "$description": "Brand navy. The one text colour (decision 20).",
+        "$description": "Quiet surfaces, and text and actions on dark surfaces.",
         "$extensions": {
           "com.figma.scopes": [
             "NONE"
@@ -79,41 +94,9 @@
           ],
           "com.figma.hiddenFromPublishing": true
         }
-      },
-      "800": {
-        "$value": "#9A7420",
-        "$type": "color",
-        "$description": "Italic headings on light backgrounds (decision 18).",
-        "$extensions": {
-          "com.figma.scopes": [
-            "NONE"
-          ],
-          "com.figma.hiddenFromPublishing": true
-        }
       }
     },
     "sand": {
-      "50": {
-        "$value": "#F5F1EB",
-        "$type": "color",
-        "$description": "Text on dark surfaces and on the navy action fill.",
-        "$extensions": {
-          "com.figma.scopes": [
-            "NONE"
-          ],
-          "com.figma.hiddenFromPublishing": true
-        }
-      },
-      "100": {
-        "$value": "#EDE8E0",
-        "$type": "color",
-        "$extensions": {
-          "com.figma.scopes": [
-            "NONE"
-          ],
-          "com.figma.hiddenFromPublishing": true
-        }
-      },
       "300": {
         "$value": "#D9D1C5",
         "$type": "color",

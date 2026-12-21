@@ -60,15 +60,15 @@ Every type in every state, on the page background, on a subtle surface and insid
 | --- | --- | --- | --- |
 | Default | — | `color-surface` fill (`color-surface-dark` for the dark card), `border-width.default` border in `color-border`, `radius-lg`; no shadow | the same |
 | Hover | `:hover` | Lifts by `space-1` and shows `shadow-md` (text) or `shadow-lg` (image); "Read more" turns `color-text`; the badge shows on an image card | no change |
-| Focus | `:focus-visible` on the link | The system focus ring around the whole card, in the `color-focus` of the surface around it (gold inside a dark surface), the shadow, and the badge on an image card | — |
+| Focus | `:focus-visible` on the link | The system focus ring around the whole card, in the `color-focus` of the surface around it (linen inside a dark surface), the shadow, and the badge on an image card | — |
 | Active | `:active` | as hover | — |
 
 The lift, the shadow and the badge take `duration-base` with `easing-standard`. Under reduced motion the card doesn't lift and the badge doesn't fade or scale; the shadow and the badge still show.
 
 | Pair | Default card | Secondary card, at the peak of the sheen |
 | --- | --- | --- |
-| Title, `color-text` | 11.27:1 | 7.33:1 |
-| Overline, text and meta, `color-text-muted` | 5.91:1 | 4.58:1 |
+| Title, `color-text` | 11.27:1 | 5.89:1 |
+| Overline, text and meta, `color-text-muted` | 5.91:1 | 3.68:1, under the 4.5:1 minimum |
 | Arrow on the badge, `color-text-on-accent` on `color-accent` | 6.11:1 | 6.11:1 |
 
 The border is decorative: a linked card is found by its heading link, not by its outline.

@@ -11,7 +11,7 @@ Two variants of one component: the full navigation, and the minimal bar for page
 | Full | `fds-nav` | The main navigation of the site: brand, links, a call to action. |
 | Minimal | `fds-nav fds-nav--minimal` | A page deep in the site that needs only a brand name and a way back, such as a case study: no menu, no drawer. |
 
-On a dark surface, add `fds-surface-dark` to the navigation: the roles switch by themselves, the bar takes `color-surface-dark`, the call to action turns gold, and the current link and its underline turn gold.
+On a dark surface, add `fds-surface-dark` to the navigation: the roles switch by themselves, the bar takes `color-surface-dark`, the call to action turns linen, and the current link and its underline turn linen.
 
 ## Parts
 
@@ -29,9 +29,9 @@ Write labels in sentence case: the label text role leaves them as written.
 
 ## The current page
 
-The link to the page you're on has `aria-current="page"` and a `border-bottom` of 1.5px in `color-border-rule` under it, and its text takes the same role: navy on a light surface, gold inside a dark surface, where the role switches by itself (decisions 72 and 73). Set `aria-current="page"` in the page's own markup, on every page that has a link to itself. A link to a section of the page (`href="#id"`) is never "current": the underline marks the page, not the scroll position, so the navigation doesn't announce changes while you read.
+The link to the page you're on has `aria-current="page"` and a `border-bottom` of 1.5px in `color-border-rule` under it, and its text takes the same role: navy on a light surface, linen inside a dark surface, where the role switches by itself (decisions 72 and 73). Set `aria-current="page"` in the page's own markup, on every page that has a link to itself. A link to a section of the page (`href="#id"`) is never "current": the underline marks the page, not the scroll position, so the navigation doesn't announce changes while you read.
 
-The marker passes on every surface: navy on a light surface is 11.27:1 against `color-background` and `color-surface`, 9.24:1 against `color-surface-subtle`; gold on a dark surface is 6.11:1 against `color-surface-dark`. Gold on a light surface (the first idea in decision 72) was 1.64:1, under the 3:1 that WCAG 1.4.11 asks of a graphic that shows a state, which is why the role is `color-border-rule`. The underline is the cue that doesn't depend on colour; `aria-current` is for screen readers.
+The marker passes on every surface: navy on a light surface is 11.27:1 against `color-background` and `color-surface`, 10.02:1 against `color-surface-subtle`; linen on a dark surface is 7.50:1 against `color-surface-dark`. Gold on a light surface (the first idea in decision 72) was 1.64:1, under the 3:1 that WCAG 1.4.11 asks of a graphic that shows a state, which is why the role is `color-border-rule`. The underline is the cue that doesn't depend on colour; `aria-current` is for screen readers.
 
 ## Collapsing
 
